@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 모자이크</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="../sort/style.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="layout-mosaic mode-image">
+  <header>
+    <span class="brand-group">
+      <a class="brand author" href="https://vvi.kr/assa" target="_blank" rel="noopener">안상수</a>
+      <a class="brand" href="../sort/">아카이브</a>
+      <a class="brand active" href="index.html">모자이크</a>
+    </span>
+
+    <ul class="mosaic-controls">
+      <li>
+        <span class="ctrl-label">데이터셋</span>
+        <select id="dataset-select" aria-label="데이터셋">
+          <option value="ahn">안상수 50</option>
+        </select>
+      </li>
+      <li class="sep" aria-hidden="true"></li>
+      <li>
+        <span class="ctrl-label">바탕</span>
+        <select id="target-mode" aria-label="바탕 모드">
+          <option value="text">글자</option>
+          <option value="noise">노이즈</option>
+          <option value="gradient">그라디언트</option>
+        </select>
+        <span id="target-text-wrap">
+          <input id="target-text" class="ctrl-input ctrl-text" type="text" value="안" maxlength="100" placeholder="안">
+        </span>
+        <span id="target-image-wrap" class="hidden">
+          <input id="target-url" class="ctrl-input ctrl-url" type="text" placeholder="이미지 URL">
+          <span class="presets"></span>
+        </span>
+      </li>
+      <li class="sep" aria-hidden="true"></li>
+      <li>
+        <span class="ctrl-label">밀도</span>
+        <input id="density" type="range" min="0" max="1" step="0.02" value="0.5">
+      </li>
+      <li>
+        <span class="ctrl-label">셀</span>
+        <select id="cell-mode" aria-label="셀 렌더 모드">
+          <option value="photo">사진</option>
+          <option value="pixel">픽셀</option>
+          <option value="dot">도트</option>
+          <option value="dither">디더</option>
+          <option value="ascii">아스키</option>
+          <option value="edge">엣지</option>
+        </select>
+      </li>
+      <li>
+        <button id="fit-mode" class="ctrl-toggle" type="button">원본 비율</button>
+      </li>
+      <li class="sep" aria-hidden="true"></li>
+      <li>
+        <button id="render" class="ctrl-toggle">↻</button>
+      </li>
+    </ul>
+
+    <span class="count">
+      <span id="dataset-name">—</span> · <span id="entry-count">—</span>점 · <span id="cell-count">—</span>셀
+    </span>
+  </header>
+
+  <main id="stage">
+    <canvas id="mosaic" class="mosaic"></canvas>
+    <div id="mosaic-tooltip"></div>
+    <div id="loading" class="loading" aria-hidden="true"><span class="char">안</span></div>
+  </main>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

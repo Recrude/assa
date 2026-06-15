@@ -1,0 +1,6 @@
+/* 안상수체 — 출처: aglab.neocities.org/hangeul-clock (font-family "Ahn") */
+@font-face { font-family: Ahn; src: url("ahn-extra-light.woff")  format("woff"); font-weight: 100; }
+@font-face { font-family: Ahn; src: url("ahn-light.woff")        format("woff"); font-weight: 300; }
+@font-face { font-family: Ahn; src: url("ahn-medium.woff")       format("woff"); font-weight: 500; }
+@font-face { font-family: Ahn; src: url("ahn-bold.woff")         format("woff"); font-weight: 700; }
+@font-face { font-family: Ahn; src: url("ahn-extra-bold.woff")   format("woff"); font-weight: 900; }

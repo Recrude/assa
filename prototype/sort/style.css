@@ -1,0 +1,212 @@
+/* 결정 단위 8의 정수배. 색은 단색 #111. 폰트는 ag 최정호체(웹) → Noto Serif KR fallback.
+   active 표시는 underline 4px만. shadow/radius/hover-fx 없음.
+   gallery transition은 정렬 보간(FLIP)에 한해 살림. */
+
+:root {
+  --pad: 16px;
+  --gap: 8px;
+  --tile: 160px;
+  --pxpercm: 4;
+  --gap-cm: 6;
+}
+
+/* ─── CSS reset (빡센, modern) ────────────────────────
+   브라우저별 default 스타일 차이 제거. form 요소·인라인 미디어·리스트 모두 명시 정상화.
+   D018(브루탈)의 P28 "빌더 흔적 유지"는 *native menulist 화살표*에 한해 적용했으나
+   브라우저 간 panel 외형까지 고려하면 closed 상태는 통일 필요 (D056). */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { line-height: inherit; }
+img, picture, video, canvas, svg { display: block; max-width: 100%; }
+img { height: auto; }
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  outline: 0;
+  border-radius: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+button { cursor: pointer; padding: 0; }
+input::-webkit-search-decoration,
+input::-webkit-search-cancel-button,
+input::-webkit-search-results-button,
+input::-webkit-search-results-decoration { display: none; }
+::-moz-focus-inner { border: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+table { border-collapse: collapse; }
+
+html, body {
+  font-family: "agchoijeongho-screen", "Noto Serif KR", "Apple SD Gothic Neo", -apple-system, serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #111;
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+button { font: inherit; color: inherit; background: transparent; border: 0; padding: 0; cursor: pointer; }
+.hidden { display: none !important; }
+
+/* ─── 헤더 ─── 모든 텍스트·컨트롤 14px / weight 400 / line-height 1.5 통일.
+   align-items: baseline + select/input/button 모두 vertical-align: baseline 으로 정렬 강제 */
+header {
+  padding: var(--pad);
+  border-bottom: 1px solid #111;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 24px;
+  row-gap: 12px;
+  flex-shrink: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+header > *,
+header *:not(input[type="range"]) {
+  font-size: 14px;
+}
+
+.brand-group { display: flex; gap: 16px; align-items: baseline; }
+.brand { color: #111; cursor: pointer; }
+.brand.active { text-decoration: underline; text-underline-offset: 4px; }
+.brand.author { /* 작가 이름 — underline 없음, 외부 링크(vvi.kr/assa) */ }
+
+/* 데이터셋 라벨 + select — 모자이크 헤더 형식과 동일 (D055) */
+.dataset-block { display: inline-flex; align-items: baseline; gap: 8px; }
+.dataset-block .ctrl-label { color: #111; }
+
+/* select — closed 상태 브라우저 통일 (D056)
+   reset에서 -webkit-appearance: none 으로 native chrome 제거됨. 직접 ▾ SVG 우측에 그림.
+   드롭다운 panel(open)은 여전히 OS native — 통일하려면 custom dropdown 필요(별도 결정) */
+#dataset-select, #grid-select, #target-mode, #cell-mode {
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #111;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'><path d='M1 1l5 5 5-5' stroke='%23111' fill='none' stroke-width='1.5' stroke-linecap='square'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 10px 6px;
+  border: 1px solid #111;
+  padding: 0 26px 0 8px;        /* 우측 화살표 자리 18px 확보 */
+  cursor: pointer;
+  vertical-align: baseline;
+  height: calc(1.5em + 2px);
+  box-sizing: border-box;
+}
+#dataset-select:focus, #grid-select:focus, #target-mode:focus { outline: none; }
+/* IE/Edge legacy expand arrow 제거 */
+#dataset-select::-ms-expand, #grid-select::-ms-expand, #target-mode::-ms-expand { display: none; }
+
+#sort-list { display: flex; flex-wrap: wrap; gap: 16px; align-items: baseline; }
+#sort-list .axis { display: inline-flex; gap: 4px; cursor: pointer; user-select: none; align-items: baseline; }
+#sort-list .axis.active .lab { text-decoration: underline; text-underline-offset: 4px; }
+#sort-list .axis .dir { width: 1ch; }
+
+#sort-list .sub { cursor: pointer; user-select: none; padding-left: 4px; vertical-align: baseline; }
+#sort-list .sub.active { text-decoration: underline; text-underline-offset: 4px; }
+#sort-list .sub.all { padding-left: 8px; padding-right: 4px; }
+
+.count { margin-left: auto; }
+
+/* ─── 메인 ─── */
+main { padding: var(--pad); flex: 1 1 auto; }
+
+/* 갤러리 — 공통 base */
+.layout-gallery .tile {
+  display: block;
+  cursor: pointer;
+  object-fit: cover;
+  transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* mode: rope (빨래줄) — 너비 통일·높이 가변·top 정렬 */
+.layout-gallery.grid-rope main {
+  display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--gap);
+}
+.layout-gallery.grid-rope .tile {
+  width: var(--tile);
+  max-height: calc(var(--tile) * 3);
+}
+
+/* mode: rows (justified rows) — 각 행마다 높이 균일, 행 폭 꽉 채움. 비율 보존 */
+.layout-gallery.grid-rows main {
+  display: flex; flex-direction: column; gap: var(--gap);
+}
+.layout-gallery.grid-rows .row {
+  display: flex; gap: var(--gap);
+}
+
+/* mode: masonry — CSS multi-column 자동 packing. column-width 기준 자동 column count */
+.layout-gallery.grid-masonry main {
+  display: block;
+  column-width: 180px;
+  column-gap: var(--gap);
+}
+.layout-gallery.grid-masonry .tile {
+  width: 100%;
+  height: auto;
+  margin-bottom: var(--gap);
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* mode: size (실제 크기) — 작품 cm 비례 그대로, flex wrap, top 정렬 */
+.layout-gallery.grid-size main {
+  display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--gap);
+}
+
+
+/* L3 실제 cm 비례 — 가로 스크롤(휠 hijack) + 끝지점 자동 줌아웃 */
+.layout-physical main {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.layout-physical .scale-line {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  gap: calc(var(--pxpercm) * var(--gap-cm) * 1px);
+  padding: var(--pad);
+  white-space: nowrap;
+  will-change: transform;
+  /* CSS transition 제거 — JS rAF 보간이 progress smoothing 담당 (D055) */
+}
+.layout-physical .work {
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.layout-physical .work img {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover;
+}
+.layout-physical .ruler {
+  border-top: 1px solid #111;
+  display: flex;
+  height: 16px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.layout-physical .ruler-track { display: flex; will-change: transform; }
+.layout-physical .ruler-tick {
+  width: calc(var(--pxpercm) * 50px);
+  border-left: 1px solid #111;
+  padding: 0 4px;
+}

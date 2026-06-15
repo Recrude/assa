@@ -1,0 +1,2930 @@
+{
+  "AHN-00001": {
+    "image": "data/images/AHN-00001.jpg",
+    "width": 400,
+    "height": 599,
+    "aspectRatio": 0.6678,
+    "avgRGB": [
+      162,
+      162,
+      162
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.6353
+    ],
+    "avgLuminance": 0.6879,
+    "dominantColors": [
+      {
+        "rgb": [
+          251,
+          251,
+          251
+        ],
+        "ratio": 0.5958
+      },
+      {
+        "rgb": [
+          49,
+          48,
+          49
+        ],
+        "ratio": 0.3228
+      },
+      {
+        "rgb": [
+          128,
+          127,
+          127
+        ],
+        "ratio": 0.0455
+      },
+      {
+        "rgb": [
+          208,
+          207,
+          208
+        ],
+        "ratio": 0.0181
+      },
+      {
+        "rgb": [
+          158,
+          157,
+          157
+        ],
+        "ratio": 0.0178
+      }
+    ],
+    "edgeDensity": 0.0452
+  },
+  "AHN-00002": {
+    "image": "data/images/AHN-00002.jpg",
+    "width": 400,
+    "height": 565,
+    "aspectRatio": 0.708,
+    "avgRGB": [
+      138,
+      132,
+      136
+    ],
+    "avgHSL": [
+      320,
+      0.025,
+      0.5294
+    ],
+    "avgLuminance": 0.5635,
+    "dominantColors": [
+      {
+        "rgb": [
+          218,
+          215,
+          220
+        ],
+        "ratio": 0.3599
+      },
+      {
+        "rgb": [
+          53,
+          48,
+          53
+        ],
+        "ratio": 0.3114
+      },
+      {
+        "rgb": [
+          161,
+          157,
+          164
+        ],
+        "ratio": 0.1538
+      },
+      {
+        "rgb": [
+          195,
+          186,
+          189
+        ],
+        "ratio": 0.1163
+      },
+      {
+        "rgb": [
+          161,
+          111,
+          89
+        ],
+        "ratio": 0.0586
+      }
+    ],
+    "edgeDensity": 0.2714
+  },
+  "AHN-00003": {
+    "image": "data/images/AHN-00003.jpg",
+    "width": 400,
+    "height": 499,
+    "aspectRatio": 0.8016,
+    "avgRGB": [
+      160,
+      160,
+      160
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.6275
+    ],
+    "avgLuminance": 0.6621,
+    "dominantColors": [
+      {
+        "rgb": [
+          239,
+          238,
+          237
+        ],
+        "ratio": 0.6244
+      },
+      {
+        "rgb": [
+          27,
+          26,
+          27
+        ],
+        "ratio": 0.2709
+      },
+      {
+        "rgb": [
+          93,
+          93,
+          94
+        ],
+        "ratio": 0.0416
+      },
+      {
+        "rgb": [
+          158,
+          158,
+          158
+        ],
+        "ratio": 0.0371
+      },
+      {
+        "rgb": [
+          128,
+          126,
+          128
+        ],
+        "ratio": 0.026
+      }
+    ],
+    "edgeDensity": 0.0482
+  },
+  "AHN-00004": {
+    "image": "data/images/AHN-00004.jpg",
+    "width": 400,
+    "height": 333,
+    "aspectRatio": 1.2012,
+    "avgRGB": [
+      185,
+      167,
+      148
+    ],
+    "avgHSL": [
+      30.81,
+      0.209,
+      0.6529
+    ],
+    "avgLuminance": 0.6607,
+    "dominantColors": [
+      {
+        "rgb": [
+          185,
+          165,
+          142
+        ],
+        "ratio": 0.4235
+      },
+      {
+        "rgb": [
+          173,
+          154,
+          134
+        ],
+        "ratio": 0.3742
+      },
+      {
+        "rgb": [
+          215,
+          204,
+          191
+        ],
+        "ratio": 0.1043
+      },
+      {
+        "rgb": [
+          164,
+          145,
+          124
+        ],
+        "ratio": 0.098
+      }
+    ],
+    "edgeDensity": 0.0856
+  },
+  "AHN-00005": {
+    "image": "data/images/AHN-00005.jpg",
+    "width": 555,
+    "height": 800,
+    "aspectRatio": 0.6937,
+    "avgRGB": [
+      189,
+      188,
+      189
+    ],
+    "avgHSL": [
+      300,
+      0.0075,
+      0.7392
+    ],
+    "avgLuminance": 0.7787,
+    "dominantColors": [
+      {
+        "rgb": [
+          245,
+          245,
+          245
+        ],
+        "ratio": 0.7391
+      },
+      {
+        "rgb": [
+          51,
+          49,
+          54
+        ],
+        "ratio": 0.2055
+      },
+      {
+        "rgb": [
+          128,
+          127,
+          130
+        ],
+        "ratio": 0.0286
+      },
+      {
+        "rgb": [
+          209,
+          208,
+          209
+        ],
+        "ratio": 0.0155
+      },
+      {
+        "rgb": [
+          161,
+          160,
+          161
+        ],
+        "ratio": 0.0113
+      }
+    ],
+    "edgeDensity": 0.0427
+  },
+  "AHN-00006": {
+    "image": "data/images/AHN-00006.jpg",
+    "width": 615,
+    "height": 800,
+    "aspectRatio": 0.7688,
+    "avgRGB": [
+      84,
+      83,
+      85
+    ],
+    "avgHSL": [
+      270,
+      0.0119,
+      0.3294
+    ],
+    "avgLuminance": 0.3822,
+    "dominantColors": [
+      {
+        "rgb": [
+          24,
+          23,
+          26
+        ],
+        "ratio": 0.5778
+      },
+      {
+        "rgb": [
+          234,
+          234,
+          234
+        ],
+        "ratio": 0.2896
+      },
+      {
+        "rgb": [
+          95,
+          94,
+          95
+        ],
+        "ratio": 0.0548
+      },
+      {
+        "rgb": [
+          160,
+          159,
+          160
+        ],
+        "ratio": 0.0435
+      },
+      {
+        "rgb": [
+          127,
+          127,
+          128
+        ],
+        "ratio": 0.0343
+      }
+    ],
+    "edgeDensity": 0.0792
+  },
+  "AHN-00007": {
+    "image": "data/images/AHN-00007.jpg",
+    "width": 593,
+    "height": 800,
+    "aspectRatio": 0.7412,
+    "avgRGB": [
+      176,
+      175,
+      178
+    ],
+    "avgHSL": [
+      260,
+      0.0191,
+      0.6922
+    ],
+    "avgLuminance": 0.7373,
+    "dominantColors": [
+      {
+        "rgb": [
+          249,
+          248,
+          248
+        ],
+        "ratio": 0.6314
+      },
+      {
+        "rgb": [
+          62,
+          60,
+          67
+        ],
+        "ratio": 0.2586
+      },
+      {
+        "rgb": [
+          127,
+          125,
+          129
+        ],
+        "ratio": 0.0531
+      },
+      {
+        "rgb": [
+          210,
+          208,
+          209
+        ],
+        "ratio": 0.0305
+      },
+      {
+        "rgb": [
+          158,
+          156,
+          159
+        ],
+        "ratio": 0.0264
+      }
+    ],
+    "edgeDensity": 0.0504
+  },
+  "AHN-00008": {
+    "image": "data/images/AHN-00008.jpg",
+    "width": 584,
+    "height": 800,
+    "aspectRatio": 0.73,
+    "avgRGB": [
+      169,
+      168,
+      170
+    ],
+    "avgHSL": [
+      270,
+      0.0116,
+      0.6627
+    ],
+    "avgLuminance": 0.7086,
+    "dominantColors": [
+      {
+        "rgb": [
+          250,
+          250,
+          250
+        ],
+        "ratio": 0.6115
+      },
+      {
+        "rgb": [
+          52,
+          49,
+          54
+        ],
+        "ratio": 0.2895
+      },
+      {
+        "rgb": [
+          129,
+          126,
+          128
+        ],
+        "ratio": 0.0447
+      },
+      {
+        "rgb": [
+          161,
+          159,
+          161
+        ],
+        "ratio": 0.0284
+      },
+      {
+        "rgb": [
+          208,
+          207,
+          208
+        ],
+        "ratio": 0.026
+      }
+    ],
+    "edgeDensity": 0.0447
+  },
+  "AHN-00009": {
+    "image": "data/images/AHN-00009.jpg",
+    "width": 590,
+    "height": 800,
+    "aspectRatio": 0.7375,
+    "avgRGB": [
+      194,
+      193,
+      194
+    ],
+    "avgHSL": [
+      300,
+      0.0081,
+      0.7588
+    ],
+    "avgLuminance": 0.7901,
+    "dominantColors": [
+      {
+        "rgb": [
+          246,
+          246,
+          246
+        ],
+        "ratio": 0.7141
+      },
+      {
+        "rgb": [
+          62,
+          59,
+          63
+        ],
+        "ratio": 0.183
+      },
+      {
+        "rgb": [
+          128,
+          126,
+          129
+        ],
+        "ratio": 0.0469
+      },
+      {
+        "rgb": [
+          209,
+          208,
+          209
+        ],
+        "ratio": 0.0328
+      },
+      {
+        "rgb": [
+          156,
+          154,
+          156
+        ],
+        "ratio": 0.0232
+      }
+    ],
+    "edgeDensity": 0.0344
+  },
+  "AHN-00010": {
+    "image": "data/images/AHN-00010.jpg",
+    "width": 529,
+    "height": 800,
+    "aspectRatio": 0.6613,
+    "avgRGB": [
+      95,
+      84,
+      118
+    ],
+    "avgHSL": [
+      259.41,
+      0.1683,
+      0.3961
+    ],
+    "avgLuminance": 0.3394,
+    "dominantColors": [
+      {
+        "rgb": [
+          71,
+          60,
+          93
+        ],
+        "ratio": 0.2774
+      },
+      {
+        "rgb": [
+          105,
+          137,
+          196
+        ],
+        "ratio": 0.2338
+      },
+      {
+        "rgb": [
+          99,
+          69,
+          90
+        ],
+        "ratio": 0.2295
+      },
+      {
+        "rgb": [
+          84,
+          57,
+          84
+        ],
+        "ratio": 0.1345
+      },
+      {
+        "rgb": [
+          128,
+          85,
+          90
+        ],
+        "ratio": 0.1247
+      }
+    ],
+    "edgeDensity": 0.0513
+  },
+  "AHN-00011": {
+    "image": "data/images/AHN-00011.jpg",
+    "width": 400,
+    "height": 601,
+    "aspectRatio": 0.6656,
+    "avgRGB": [
+      117,
+      111,
+      180
+    ],
+    "avgHSL": [
+      245.22,
+      0.3151,
+      0.5706
+    ],
+    "avgLuminance": 0.4508,
+    "dominantColors": [
+      {
+        "rgb": [
+          95,
+          104,
+          173
+        ],
+        "ratio": 0.3791
+      },
+      {
+        "rgb": [
+          107,
+          123,
+          195
+        ],
+        "ratio": 0.3191
+      },
+      {
+        "rgb": [
+          180,
+          107,
+          177
+        ],
+        "ratio": 0.1384
+      },
+      {
+        "rgb": [
+          112,
+          130,
+          199
+        ],
+        "ratio": 0.1285
+      },
+      {
+        "rgb": [
+          86,
+          76,
+          122
+        ],
+        "ratio": 0.0349
+      }
+    ],
+    "edgeDensity": 0.0123
+  },
+  "AHN-00012": {
+    "image": "data/images/AHN-00012.jpg",
+    "width": 400,
+    "height": 399,
+    "aspectRatio": 1.0025,
+    "avgRGB": [
+      219,
+      220,
+      222
+    ],
+    "avgHSL": [
+      220,
+      0.0435,
+      0.8647
+    ],
+    "avgLuminance": 0.869,
+    "dominantColors": [
+      {
+        "rgb": [
+          235,
+          236,
+          237
+        ],
+        "ratio": 0.8988
+      },
+      {
+        "rgb": [
+          44,
+          43,
+          47
+        ],
+        "ratio": 0.0478
+      },
+      {
+        "rgb": [
+          126,
+          126,
+          130
+        ],
+        "ratio": 0.0192
+      },
+      {
+        "rgb": [
+          209,
+          209,
+          211
+        ],
+        "ratio": 0.0184
+      },
+      {
+        "rgb": [
+          162,
+          161,
+          164
+        ],
+        "ratio": 0.0158
+      }
+    ],
+    "edgeDensity": 0.0336
+  },
+  "AHN-00013": {
+    "image": "data/images/AHN-00013.jpg",
+    "width": 641,
+    "height": 800,
+    "aspectRatio": 0.8013,
+    "avgRGB": [
+      233,
+      233,
+      234
+    ],
+    "avgHSL": [
+      240,
+      0.0233,
+      0.9157
+    ],
+    "avgLuminance": 0.9199,
+    "dominantColors": [
+      {
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 0.6829
+      },
+      {
+        "rgb": [
+          208,
+          208,
+          209
+        ],
+        "ratio": 0.0943
+      },
+      {
+        "rgb": [
+          252,
+          252,
+          252
+        ],
+        "ratio": 0.0881
+      },
+      {
+        "rgb": [
+          163,
+          163,
+          166
+        ],
+        "ratio": 0.0872
+      },
+      {
+        "rgb": [
+          97,
+          95,
+          100
+        ],
+        "ratio": 0.0475
+      }
+    ],
+    "edgeDensity": 0.0726
+  },
+  "AHN-00015": {
+    "image": "data/images/AHN-00015.jpg",
+    "width": 620,
+    "height": 800,
+    "aspectRatio": 0.775,
+    "avgRGB": [
+      183,
+      183,
+      184
+    ],
+    "avgHSL": [
+      240,
+      0.007,
+      0.7196
+    ],
+    "avgLuminance": 0.7613,
+    "dominantColors": [
+      {
+        "rgb": [
+          246,
+          247,
+          247
+        ],
+        "ratio": 0.7212
+      },
+      {
+        "rgb": [
+          41,
+          40,
+          42
+        ],
+        "ratio": 0.24
+      },
+      {
+        "rgb": [
+          162,
+          161,
+          162
+        ],
+        "ratio": 0.0209
+      },
+      {
+        "rgb": [
+          209,
+          209,
+          209
+        ],
+        "ratio": 0.0179
+      }
+    ],
+    "edgeDensity": 0.0547
+  },
+  "AHN-00016": {
+    "image": "data/images/AHN-00016.jpg",
+    "width": 636,
+    "height": 800,
+    "aspectRatio": 0.795,
+    "avgRGB": [
+      220,
+      220,
+      220
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.8627
+    ],
+    "avgLuminance": 0.8755,
+    "dominantColors": [
+      {
+        "rgb": [
+          246,
+          246,
+          246
+        ],
+        "ratio": 0.858
+      },
+      {
+        "rgb": [
+          61,
+          59,
+          62
+        ],
+        "ratio": 0.0983
+      },
+      {
+        "rgb": [
+          128,
+          127,
+          128
+        ],
+        "ratio": 0.0219
+      },
+      {
+        "rgb": [
+          161,
+          160,
+          161
+        ],
+        "ratio": 0.0114
+      },
+      {
+        "rgb": [
+          207,
+          206,
+          207
+        ],
+        "ratio": 0.0105
+      }
+    ],
+    "edgeDensity": 0.027
+  },
+  "AHN-00017": {
+    "image": "data/images/AHN-00017.jpg",
+    "width": 543,
+    "height": 800,
+    "aspectRatio": 0.6787,
+    "avgRGB": [
+      193,
+      193,
+      194
+    ],
+    "avgHSL": [
+      240,
+      0.0081,
+      0.7588
+    ],
+    "avgLuminance": 0.7931,
+    "dominantColors": [
+      {
+        "rgb": [
+          245,
+          245,
+          245
+        ],
+        "ratio": 0.7241
+      },
+      {
+        "rgb": [
+          68,
+          66,
+          71
+        ],
+        "ratio": 0.1726
+      },
+      {
+        "rgb": [
+          127,
+          126,
+          129
+        ],
+        "ratio": 0.0534
+      },
+      {
+        "rgb": [
+          158,
+          157,
+          159
+        ],
+        "ratio": 0.0313
+      },
+      {
+        "rgb": [
+          208,
+          207,
+          208
+        ],
+        "ratio": 0.0185
+      }
+    ],
+    "edgeDensity": 0.0456
+  },
+  "AHN-00018": {
+    "image": "data/images/AHN-00018.jpg",
+    "width": 639,
+    "height": 800,
+    "aspectRatio": 0.7987,
+    "avgRGB": [
+      202,
+      201,
+      202
+    ],
+    "avgHSL": [
+      300,
+      0.0093,
+      0.7902
+    ],
+    "avgLuminance": 0.8174,
+    "dominantColors": [
+      {
+        "rgb": [
+          246,
+          246,
+          245
+        ],
+        "ratio": 0.7966
+      },
+      {
+        "rgb": [
+          38,
+          37,
+          42
+        ],
+        "ratio": 0.1529
+      },
+      {
+        "rgb": [
+          128,
+          126,
+          129
+        ],
+        "ratio": 0.021
+      },
+      {
+        "rgb": [
+          208,
+          208,
+          208
+        ],
+        "ratio": 0.0163
+      },
+      {
+        "rgb": [
+          159,
+          158,
+          159
+        ],
+        "ratio": 0.0132
+      }
+    ],
+    "edgeDensity": 0.0295
+  },
+  "AHN-00019": {
+    "image": "data/images/AHN-00019.jpg",
+    "width": 613,
+    "height": 800,
+    "aspectRatio": 0.7662,
+    "avgRGB": [
+      207,
+      207,
+      208
+    ],
+    "avgHSL": [
+      240,
+      0.0105,
+      0.8137
+    ],
+    "avgLuminance": 0.8387,
+    "dominantColors": [
+      {
+        "rgb": [
+          247,
+          247,
+          247
+        ],
+        "ratio": 0.8065
+      },
+      {
+        "rgb": [
+          43,
+          43,
+          48
+        ],
+        "ratio": 0.13
+      },
+      {
+        "rgb": [
+          128,
+          127,
+          130
+        ],
+        "ratio": 0.0253
+      },
+      {
+        "rgb": [
+          209,
+          209,
+          209
+        ],
+        "ratio": 0.0234
+      },
+      {
+        "rgb": [
+          157,
+          156,
+          158
+        ],
+        "ratio": 0.0148
+      }
+    ],
+    "edgeDensity": 0.0295
+  },
+  "AHN-00020": {
+    "image": "data/images/AHN-00020.jpg",
+    "width": 610,
+    "height": 800,
+    "aspectRatio": 0.7625,
+    "avgRGB": [
+      212,
+      211,
+      212
+    ],
+    "avgHSL": [
+      300,
+      0.0115,
+      0.8294
+    ],
+    "avgLuminance": 0.8515,
+    "dominantColors": [
+      {
+        "rgb": [
+          246,
+          246,
+          246
+        ],
+        "ratio": 0.8337
+      },
+      {
+        "rgb": [
+          47,
+          45,
+          51
+        ],
+        "ratio": 0.1174
+      },
+      {
+        "rgb": [
+          127,
+          126,
+          129
+        ],
+        "ratio": 0.02
+      },
+      {
+        "rgb": [
+          162,
+          161,
+          163
+        ],
+        "ratio": 0.0147
+      },
+      {
+        "rgb": [
+          209,
+          208,
+          209
+        ],
+        "ratio": 0.0142
+      }
+    ],
+    "edgeDensity": 0.0251
+  },
+  "AHN-00021": {
+    "image": "data/images/AHN-00021.jpg",
+    "width": 638,
+    "height": 800,
+    "aspectRatio": 0.7975,
+    "avgRGB": [
+      80,
+      81,
+      85
+    ],
+    "avgHSL": [
+      228,
+      0.0303,
+      0.3235
+    ],
+    "avgLuminance": 0.2965,
+    "dominantColors": [
+      {
+        "rgb": [
+          32,
+          33,
+          38
+        ],
+        "ratio": 0.66
+      },
+      {
+        "rgb": [
+          240,
+          241,
+          243
+        ],
+        "ratio": 0.1421
+      },
+      {
+        "rgb": [
+          78,
+          79,
+          84
+        ],
+        "ratio": 0.1271
+      },
+      {
+        "rgb": [
+          158,
+          158,
+          162
+        ],
+        "ratio": 0.0375
+      },
+      {
+        "rgb": [
+          125,
+          126,
+          131
+        ],
+        "ratio": 0.0333
+      }
+    ],
+    "edgeDensity": 0.0734
+  },
+  "AHN-00022": {
+    "image": "data/images/AHN-00022.jpg",
+    "width": 640,
+    "height": 800,
+    "aspectRatio": 0.8,
+    "avgRGB": [
+      95,
+      97,
+      103
+    ],
+    "avgHSL": [
+      225,
+      0.0404,
+      0.3882
+    ],
+    "avgLuminance": 0.3571,
+    "dominantColors": [
+      {
+        "rgb": [
+          34,
+          35,
+          42
+        ],
+        "ratio": 0.543
+      },
+      {
+        "rgb": [
+          233,
+          237,
+          242
+        ],
+        "ratio": 0.209
+      },
+      {
+        "rgb": [
+          77,
+          78,
+          84
+        ],
+        "ratio": 0.1862
+      },
+      {
+        "rgb": [
+          123,
+          126,
+          132
+        ],
+        "ratio": 0.0351
+      },
+      {
+        "rgb": [
+          157,
+          160,
+          166
+        ],
+        "ratio": 0.0266
+      }
+    ],
+    "edgeDensity": 0.0856
+  },
+  "AHN-00023": {
+    "image": "data/images/AHN-00023.jpg",
+    "width": 619,
+    "height": 800,
+    "aspectRatio": 0.7738,
+    "avgRGB": [
+      83,
+      82,
+      82
+    ],
+    "avgHSL": [
+      0,
+      0.0061,
+      0.3235
+    ],
+    "avgLuminance": 0.2862,
+    "dominantColors": [
+      {
+        "rgb": [
+          23,
+          23,
+          23
+        ],
+        "ratio": 0.5122
+      },
+      {
+        "rgb": [
+          39,
+          38,
+          38
+        ],
+        "ratio": 0.2414
+      },
+      {
+        "rgb": [
+          228,
+          227,
+          226
+        ],
+        "ratio": 0.1957
+      },
+      {
+        "rgb": [
+          128,
+          127,
+          127
+        ],
+        "ratio": 0.03
+      },
+      {
+        "rgb": [
+          93,
+          92,
+          92
+        ],
+        "ratio": 0.0206
+      }
+    ],
+    "edgeDensity": 0.093
+  },
+  "AHN-00024": {
+    "image": "data/images/AHN-00024.jpg",
+    "width": 619,
+    "height": 800,
+    "aspectRatio": 0.7738,
+    "avgRGB": [
+      100,
+      99,
+      101
+    ],
+    "avgHSL": [
+      270,
+      0.01,
+      0.3922
+    ],
+    "avgLuminance": 0.3535,
+    "dominantColors": [
+      {
+        "rgb": [
+          35,
+          33,
+          36
+        ],
+        "ratio": 0.6536
+      },
+      {
+        "rgb": [
+          237,
+          237,
+          237
+        ],
+        "ratio": 0.2412
+      },
+      {
+        "rgb": [
+          84,
+          83,
+          84
+        ],
+        "ratio": 0.0621
+      },
+      {
+        "rgb": [
+          159,
+          158,
+          159
+        ],
+        "ratio": 0.0256
+      },
+      {
+        "rgb": [
+          129,
+          127,
+          128
+        ],
+        "ratio": 0.0175
+      }
+    ],
+    "edgeDensity": 0.1054
+  },
+  "AHN-00025": {
+    "image": "data/images/AHN-00025.jpg",
+    "width": 619,
+    "height": 800,
+    "aspectRatio": 0.7738,
+    "avgRGB": [
+      209,
+      209,
+      212
+    ],
+    "avgHSL": [
+      240,
+      0.0337,
+      0.8255
+    ],
+    "avgLuminance": 0.8416,
+    "dominantColors": [
+      {
+        "rgb": [
+          244,
+          245,
+          247
+        ],
+        "ratio": 0.8047
+      },
+      {
+        "rgb": [
+          55,
+          53,
+          57
+        ],
+        "ratio": 0.117
+      },
+      {
+        "rgb": [
+          127,
+          126,
+          129
+        ],
+        "ratio": 0.0352
+      },
+      {
+        "rgb": [
+          208,
+          208,
+          209
+        ],
+        "ratio": 0.0236
+      },
+      {
+        "rgb": [
+          159,
+          159,
+          161
+        ],
+        "ratio": 0.0195
+      }
+    ],
+    "edgeDensity": 0.0399
+  },
+  "AHN-00026": {
+    "image": "data/images/AHN-00026.jpg",
+    "width": 640,
+    "height": 800,
+    "aspectRatio": 0.8,
+    "avgRGB": [
+      216,
+      216,
+      217
+    ],
+    "avgHSL": [
+      240,
+      0.013,
+      0.849
+    ],
+    "avgLuminance": 0.8665,
+    "dominantColors": [
+      {
+        "rgb": [
+          245,
+          245,
+          245
+        ],
+        "ratio": 0.8424
+      },
+      {
+        "rgb": [
+          65,
+          63,
+          66
+        ],
+        "ratio": 0.0877
+      },
+      {
+        "rgb": [
+          127,
+          126,
+          128
+        ],
+        "ratio": 0.0359
+      },
+      {
+        "rgb": [
+          205,
+          206,
+          206
+        ],
+        "ratio": 0.0173
+      },
+      {
+        "rgb": [
+          156,
+          156,
+          157
+        ],
+        "ratio": 0.0168
+      }
+    ],
+    "edgeDensity": 0.0338
+  },
+  "AHN-00027": {
+    "image": "data/images/AHN-00027.jpg",
+    "width": 639,
+    "height": 800,
+    "aspectRatio": 0.7987,
+    "avgRGB": [
+      214,
+      213,
+      214
+    ],
+    "avgHSL": [
+      300,
+      0.012,
+      0.8373
+    ],
+    "avgLuminance": 0.8568,
+    "dominantColors": [
+      {
+        "rgb": [
+          246,
+          246,
+          246
+        ],
+        "ratio": 0.8221
+      },
+      {
+        "rgb": [
+          59,
+          57,
+          60
+        ],
+        "ratio": 0.1061
+      },
+      {
+        "rgb": [
+          127,
+          127,
+          129
+        ],
+        "ratio": 0.0324
+      },
+      {
+        "rgb": [
+          209,
+          209,
+          209
+        ],
+        "ratio": 0.022
+      },
+      {
+        "rgb": [
+          158,
+          157,
+          158
+        ],
+        "ratio": 0.0174
+      }
+    ],
+    "edgeDensity": 0.0337
+  },
+  "AHN-00028": {
+    "image": "data/images/AHN-00028.jpg",
+    "width": 400,
+    "height": 506,
+    "aspectRatio": 0.7905,
+    "avgRGB": [
+      227,
+      227,
+      227
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.8902
+    ],
+    "avgLuminance": 0.9063,
+    "dominantColors": [
+      {
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 0.8766
+      },
+      {
+        "rgb": [
+          32,
+          32,
+          32
+        ],
+        "ratio": 0.0851
+      },
+      {
+        "rgb": [
+          122,
+          122,
+          132
+        ],
+        "ratio": 0.0187
+      },
+      {
+        "rgb": [
+          209,
+          209,
+          209
+        ],
+        "ratio": 0.011
+      },
+      {
+        "rgb": [
+          157,
+          157,
+          158
+        ],
+        "ratio": 0.0086
+      }
+    ],
+    "edgeDensity": 0.0234
+  },
+  "AHN-00029": {
+    "image": "data/images/AHN-00029.jpg",
+    "width": 636,
+    "height": 800,
+    "aspectRatio": 0.795,
+    "avgRGB": [
+      203,
+      203,
+      203
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.7961
+    ],
+    "avgLuminance": 0.8155,
+    "dominantColors": [
+      {
+        "rgb": [
+          250,
+          250,
+          250
+        ],
+        "ratio": 0.7559
+      },
+      {
+        "rgb": [
+          55,
+          53,
+          55
+        ],
+        "ratio": 0.1675
+      },
+      {
+        "rgb": [
+          128,
+          127,
+          128
+        ],
+        "ratio": 0.0414
+      },
+      {
+        "rgb": [
+          155,
+          154,
+          155
+        ],
+        "ratio": 0.0186
+      },
+      {
+        "rgb": [
+          209,
+          209,
+          209
+        ],
+        "ratio": 0.0166
+      }
+    ],
+    "edgeDensity": 0.0362
+  },
+  "AHN-00030": {
+    "image": "data/images/AHN-00030.jpg",
+    "width": 636,
+    "height": 800,
+    "aspectRatio": 0.795,
+    "avgRGB": [
+      208,
+      208,
+      208
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.8157
+    ],
+    "avgLuminance": 0.8385,
+    "dominantColors": [
+      {
+        "rgb": [
+          249,
+          249,
+          249
+        ],
+        "ratio": 0.7887
+      },
+      {
+        "rgb": [
+          50,
+          49,
+          50
+        ],
+        "ratio": 0.1328
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          126
+        ],
+        "ratio": 0.0356
+      },
+      {
+        "rgb": [
+          158,
+          158,
+          158
+        ],
+        "ratio": 0.0231
+      },
+      {
+        "rgb": [
+          208,
+          208,
+          208
+        ],
+        "ratio": 0.0198
+      }
+    ],
+    "edgeDensity": 0.0332
+  },
+  "AHN-00031": {
+    "image": "data/images/AHN-00031.jpg",
+    "width": 400,
+    "height": 509,
+    "aspectRatio": 0.7859,
+    "avgRGB": [
+      228,
+      228,
+      228
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.8941
+    ],
+    "avgLuminance": 0.9041,
+    "dominantColors": [
+      {
+        "rgb": [
+          243,
+          243,
+          243
+        ],
+        "ratio": 0.9111
+      },
+      {
+        "rgb": [
+          62,
+          62,
+          62
+        ],
+        "ratio": 0.0459
+      },
+      {
+        "rgb": [
+          129,
+          127,
+          128
+        ],
+        "ratio": 0.0194
+      },
+      {
+        "rgb": [
+          158,
+          158,
+          158
+        ],
+        "ratio": 0.012
+      },
+      {
+        "rgb": [
+          207,
+          207,
+          207
+        ],
+        "ratio": 0.0115
+      }
+    ],
+    "edgeDensity": 0.022
+  },
+  "AHN-00032": {
+    "image": "data/images/AHN-00032.jpg",
+    "width": 400,
+    "height": 506,
+    "aspectRatio": 0.7905,
+    "avgRGB": [
+      233,
+      233,
+      233
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.9137
+    ],
+    "avgLuminance": 0.9225,
+    "dominantColors": [
+      {
+        "rgb": [
+          245,
+          245,
+          245
+        ],
+        "ratio": 0.9304
+      },
+      {
+        "rgb": [
+          65,
+          64,
+          65
+        ],
+        "ratio": 0.0368
+      },
+      {
+        "rgb": [
+          128,
+          127,
+          128
+        ],
+        "ratio": 0.0142
+      },
+      {
+        "rgb": [
+          158,
+          158,
+          158
+        ],
+        "ratio": 0.0103
+      },
+      {
+        "rgb": [
+          208,
+          208,
+          208
+        ],
+        "ratio": 0.0084
+      }
+    ],
+    "edgeDensity": 0.0184
+  },
+  "AHN-00033": {
+    "image": "data/images/AHN-00033.jpg",
+    "width": 614,
+    "height": 800,
+    "aspectRatio": 0.7675,
+    "avgRGB": [
+      232,
+      232,
+      233
+    ],
+    "avgHSL": [
+      240,
+      0.0222,
+      0.9118
+    ],
+    "avgLuminance": 0.9174,
+    "dominantColors": [
+      {
+        "rgb": [
+          242,
+          242,
+          243
+        ],
+        "ratio": 0.906
+      },
+      {
+        "rgb": [
+          215,
+          215,
+          217
+        ],
+        "ratio": 0.0414
+      },
+      {
+        "rgb": [
+          72,
+          70,
+          73
+        ],
+        "ratio": 0.0292
+      },
+      {
+        "rgb": [
+          128,
+          126,
+          128
+        ],
+        "ratio": 0.0138
+      },
+      {
+        "rgb": [
+          156,
+          155,
+          156
+        ],
+        "ratio": 0.0096
+      }
+    ],
+    "edgeDensity": 0.0126
+  },
+  "AHN-00034": {
+    "image": "data/images/AHN-00034.jpg",
+    "width": 615,
+    "height": 800,
+    "aspectRatio": 0.7688,
+    "avgRGB": [
+      84,
+      83,
+      85
+    ],
+    "avgHSL": [
+      270,
+      0.0119,
+      0.3294
+    ],
+    "avgLuminance": 0.3822,
+    "dominantColors": [
+      {
+        "rgb": [
+          24,
+          23,
+          26
+        ],
+        "ratio": 0.5778
+      },
+      {
+        "rgb": [
+          234,
+          234,
+          234
+        ],
+        "ratio": 0.2896
+      },
+      {
+        "rgb": [
+          95,
+          94,
+          95
+        ],
+        "ratio": 0.0548
+      },
+      {
+        "rgb": [
+          160,
+          159,
+          160
+        ],
+        "ratio": 0.0435
+      },
+      {
+        "rgb": [
+          127,
+          127,
+          128
+        ],
+        "ratio": 0.0343
+      }
+    ],
+    "edgeDensity": 0.0792
+  },
+  "AHN-00035": {
+    "image": "data/images/AHN-00035.jpg",
+    "width": 621,
+    "height": 800,
+    "aspectRatio": 0.7762,
+    "avgRGB": [
+      72,
+      71,
+      73
+    ],
+    "avgHSL": [
+      270,
+      0.0139,
+      0.2824
+    ],
+    "avgLuminance": 0.3259,
+    "dominantColors": [
+      {
+        "rgb": [
+          26,
+          24,
+          26
+        ],
+        "ratio": 0.4572
+      },
+      {
+        "rgb": [
+          222,
+          222,
+          222
+        ],
+        "ratio": 0.2342
+      },
+      {
+        "rgb": [
+          38,
+          37,
+          39
+        ],
+        "ratio": 0.2203
+      },
+      {
+        "rgb": [
+          90,
+          89,
+          91
+        ],
+        "ratio": 0.0499
+      },
+      {
+        "rgb": [
+          127,
+          127,
+          129
+        ],
+        "ratio": 0.0385
+      }
+    ],
+    "edgeDensity": 0.0874
+  },
+  "AHN-00036": {
+    "image": "data/images/AHN-00036.jpg",
+    "width": 400,
+    "height": 477,
+    "aspectRatio": 0.8386,
+    "avgRGB": [
+      130,
+      132,
+      138
+    ],
+    "avgHSL": [
+      225,
+      0.0331,
+      0.5255
+    ],
+    "avgLuminance": 0.511,
+    "dominantColors": [
+      {
+        "rgb": [
+          114,
+          117,
+          122
+        ],
+        "ratio": 0.5607
+      },
+      {
+        "rgb": [
+          120,
+          123,
+          130
+        ],
+        "ratio": 0.3426
+      },
+      {
+        "rgb": [
+          197,
+          198,
+          201
+        ],
+        "ratio": 0.0967
+      }
+    ],
+    "edgeDensity": 0.0207
+  },
+  "AHN-00037": {
+    "image": "data/images/AHN-00037.jpg",
+    "width": 637,
+    "height": 800,
+    "aspectRatio": 0.7963,
+    "avgRGB": [
+      69,
+      165,
+      138
+    ],
+    "avgHSL": [
+      163.13,
+      0.4103,
+      0.4588
+    ],
+    "avgLuminance": 0.5687,
+    "dominantColors": [
+      {
+        "rgb": [
+          3,
+          195,
+          189
+        ],
+        "ratio": 0.3616
+      },
+      {
+        "rgb": [
+          12,
+          202,
+          197
+        ],
+        "ratio": 0.2955
+      },
+      {
+        "rgb": [
+          220,
+          87,
+          9
+        ],
+        "ratio": 0.226
+      },
+      {
+        "rgb": [
+          9,
+          186,
+          179
+        ],
+        "ratio": 0.0818
+      },
+      {
+        "rgb": [
+          109,
+          146,
+          107
+        ],
+        "ratio": 0.0351
+      }
+    ],
+    "edgeDensity": 0.0153
+  },
+  "AHN-00038": {
+    "image": "data/images/AHN-00038.jpg",
+    "width": 638,
+    "height": 800,
+    "aspectRatio": 0.7975,
+    "avgRGB": [
+      168,
+      163,
+      111
+    ],
+    "avgHSL": [
+      54.74,
+      0.2468,
+      0.5471
+    ],
+    "avgLuminance": 0.6216,
+    "dominantColors": [
+      {
+        "rgb": [
+          142,
+          147,
+          154
+        ],
+        "ratio": 0.7389
+      },
+      {
+        "rgb": [
+          236,
+          205,
+          4
+        ],
+        "ratio": 0.2245
+      },
+      {
+        "rgb": [
+          185,
+          173,
+          84
+        ],
+        "ratio": 0.036
+      },
+      {
+        "rgb": [
+          127,
+          137,
+          167
+        ],
+        "ratio": 0.0006
+      }
+    ],
+    "edgeDensity": 0.0109
+  },
+  "AHN-00039": {
+    "image": "data/images/AHN-00039.jpg",
+    "width": 400,
+    "height": 478,
+    "aspectRatio": 0.8368,
+    "avgRGB": [
+      93,
+      113,
+      192
+    ],
+    "avgHSL": [
+      227.88,
+      0.44,
+      0.5588
+    ],
+    "avgLuminance": 0.4444,
+    "dominantColors": [
+      {
+        "rgb": [
+          75,
+          102,
+          215
+        ],
+        "ratio": 0.6598
+      },
+      {
+        "rgb": [
+          69,
+          96,
+          216
+        ],
+        "ratio": 0.2087
+      },
+      {
+        "rgb": [
+          225,
+          199,
+          36
+        ],
+        "ratio": 0.0779
+      },
+      {
+        "rgb": [
+          131,
+          136,
+          141
+        ],
+        "ratio": 0.0342
+      },
+      {
+        "rgb": [
+          100,
+          116,
+          176
+        ],
+        "ratio": 0.0195
+      }
+    ],
+    "edgeDensity": 0.0152
+  },
+  "AHN-00040": {
+    "image": "data/images/AHN-00040.jpg",
+    "width": 400,
+    "height": 481,
+    "aspectRatio": 0.8316,
+    "avgRGB": [
+      99,
+      118,
+      196
+    ],
+    "avgHSL": [
+      228.25,
+      0.4512,
+      0.5784
+    ],
+    "avgLuminance": 0.4644,
+    "dominantColors": [
+      {
+        "rgb": [
+          83,
+          108,
+          217
+        ],
+        "ratio": 0.7118
+      },
+      {
+        "rgb": [
+          84,
+          110,
+          224
+        ],
+        "ratio": 0.1714
+      },
+      {
+        "rgb": [
+          228,
+          201,
+          33
+        ],
+        "ratio": 0.0725
+      },
+      {
+        "rgb": [
+          133,
+          139,
+          149
+        ],
+        "ratio": 0.0275
+      },
+      {
+        "rgb": [
+          104,
+          120,
+          179
+        ],
+        "ratio": 0.0167
+      }
+    ],
+    "edgeDensity": 0.0145
+  },
+  "AHN-00041": {
+    "image": "data/images/AHN-00041.jpg",
+    "width": 400,
+    "height": 479,
+    "aspectRatio": 0.8351,
+    "avgRGB": [
+      95,
+      114,
+      188
+    ],
+    "avgHSL": [
+      227.74,
+      0.4097,
+      0.5549
+    ],
+    "avgLuminance": 0.4462,
+    "dominantColors": [
+      {
+        "rgb": [
+          74,
+          101,
+          215
+        ],
+        "ratio": 0.4999
+      },
+      {
+        "rgb": [
+          72,
+          99,
+          215
+        ],
+        "ratio": 0.3495
+      },
+      {
+        "rgb": [
+          221,
+          197,
+          37
+        ],
+        "ratio": 0.0958
+      },
+      {
+        "rgb": [
+          130,
+          136,
+          141
+        ],
+        "ratio": 0.0367
+      },
+      {
+        "rgb": [
+          96,
+          113,
+          178
+        ],
+        "ratio": 0.0181
+      }
+    ],
+    "edgeDensity": 0.0172
+  },
+  "AHN-00042": {
+    "image": "data/images/AHN-00042.jpg",
+    "width": 400,
+    "height": 481,
+    "aspectRatio": 0.8316,
+    "avgRGB": [
+      92,
+      112,
+      193
+    ],
+    "avgHSL": [
+      228.12,
+      0.4489,
+      0.5588
+    ],
+    "avgLuminance": 0.4399,
+    "dominantColors": [
+      {
+        "rgb": [
+          75,
+          101,
+          215
+        ],
+        "ratio": 0.6723
+      },
+      {
+        "rgb": [
+          69,
+          95,
+          213
+        ],
+        "ratio": 0.212
+      },
+      {
+        "rgb": [
+          226,
+          200,
+          35
+        ],
+        "ratio": 0.0802
+      },
+      {
+        "rgb": [
+          132,
+          136,
+          142
+        ],
+        "ratio": 0.023
+      },
+      {
+        "rgb": [
+          95,
+          111,
+          181
+        ],
+        "ratio": 0.0124
+      }
+    ],
+    "edgeDensity": 0.0147
+  },
+  "AHN-00043": {
+    "image": "data/images/AHN-00043.jpg",
+    "width": 400,
+    "height": 481,
+    "aspectRatio": 0.8316,
+    "avgRGB": [
+      93,
+      113,
+      190
+    ],
+    "avgHSL": [
+      227.63,
+      0.4273,
+      0.5549
+    ],
+    "avgLuminance": 0.4419,
+    "dominantColors": [
+      {
+        "rgb": [
+          74,
+          101,
+          214
+        ],
+        "ratio": 0.694
+      },
+      {
+        "rgb": [
+          68,
+          95,
+          209
+        ],
+        "ratio": 0.1834
+      },
+      {
+        "rgb": [
+          220,
+          196,
+          40
+        ],
+        "ratio": 0.0947
+      },
+      {
+        "rgb": [
+          127,
+          132,
+          144
+        ],
+        "ratio": 0.0175
+      },
+      {
+        "rgb": [
+          91,
+          110,
+          182
+        ],
+        "ratio": 0.0105
+      }
+    ],
+    "edgeDensity": 0.0161
+  },
+  "AHN-00044": {
+    "image": "data/images/AHN-00044.jpg",
+    "width": 400,
+    "height": 480,
+    "aspectRatio": 0.8333,
+    "avgRGB": [
+      232,
+      122,
+      113
+    ],
+    "avgHSL": [
+      4.54,
+      0.7212,
+      0.6765
+    ],
+    "avgLuminance": 0.5652,
+    "dominantColors": [
+      {
+        "rgb": [
+          243,
+          111,
+          131
+        ],
+        "ratio": 0.6742
+      },
+      {
+        "rgb": [
+          237,
+          106,
+          125
+        ],
+        "ratio": 0.1972
+      },
+      {
+        "rgb": [
+          188,
+          190,
+          33
+        ],
+        "ratio": 0.118
+      },
+      {
+        "rgb": [
+          242,
+          95,
+          131
+        ],
+        "ratio": 0.0106
+      }
+    ],
+    "edgeDensity": 0.0085
+  },
+  "AHN-00045": {
+    "image": "data/images/AHN-00045.jpg",
+    "width": 400,
+    "height": 481,
+    "aspectRatio": 0.8316,
+    "avgRGB": [
+      198,
+      145,
+      239
+    ],
+    "avgHSL": [
+      273.83,
+      0.746,
+      0.7529
+    ],
+    "avgLuminance": 0.6395,
+    "dominantColors": [
+      {
+        "rgb": [
+          219,
+          142,
+          251
+        ],
+        "ratio": 0.509
+      },
+      {
+        "rgb": [
+          203,
+          122,
+          253
+        ],
+        "ratio": 0.284
+      },
+      {
+        "rgb": [
+          105,
+          237,
+          156
+        ],
+        "ratio": 0.0833
+      },
+      {
+        "rgb": [
+          188,
+          112,
+          246
+        ],
+        "ratio": 0.0773
+      },
+      {
+        "rgb": [
+          165,
+          184,
+          208
+        ],
+        "ratio": 0.0464
+      }
+    ],
+    "edgeDensity": 0.0138
+  },
+  "AHN-00046": {
+    "image": "data/images/AHN-00046.jpg",
+    "width": 582,
+    "height": 800,
+    "aspectRatio": 0.7275,
+    "avgRGB": [
+      191,
+      190,
+      191
+    ],
+    "avgHSL": [
+      300,
+      0.0078,
+      0.7471
+    ],
+    "avgLuminance": 0.7818,
+    "dominantColors": [
+      {
+        "rgb": [
+          247,
+          247,
+          247
+        ],
+        "ratio": 0.7062
+      },
+      {
+        "rgb": [
+          51,
+          49,
+          54
+        ],
+        "ratio": 0.1914
+      },
+      {
+        "rgb": [
+          127,
+          125,
+          129
+        ],
+        "ratio": 0.0384
+      },
+      {
+        "rgb": [
+          209,
+          209,
+          209
+        ],
+        "ratio": 0.0326
+      },
+      {
+        "rgb": [
+          162,
+          160,
+          162
+        ],
+        "ratio": 0.0315
+      }
+    ],
+    "edgeDensity": 0.0354
+  },
+  "AHN-00047": {
+    "image": "data/images/AHN-00047.jpg",
+    "width": 400,
+    "height": 461,
+    "aspectRatio": 0.8677,
+    "avgRGB": [
+      233,
+      234,
+      234
+    ],
+    "avgHSL": [
+      180,
+      0.0233,
+      0.9157
+    ],
+    "avgLuminance": 0.9289,
+    "dominantColors": [
+      {
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 0.8917
+      },
+      {
+        "rgb": [
+          37,
+          40,
+          47
+        ],
+        "ratio": 0.0613
+      },
+      {
+        "rgb": [
+          123,
+          125,
+          129
+        ],
+        "ratio": 0.0171
+      },
+      {
+        "rgb": [
+          207,
+          209,
+          211
+        ],
+        "ratio": 0.0168
+      },
+      {
+        "rgb": [
+          164,
+          166,
+          169
+        ],
+        "ratio": 0.0131
+      }
+    ],
+    "edgeDensity": 0.0221
+  },
+  "AHN-00048": {
+    "image": "data/images/AHN-00048.jpg",
+    "width": 400,
+    "height": 460,
+    "aspectRatio": 0.8696,
+    "avgRGB": [
+      233,
+      233,
+      233
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.9137
+    ],
+    "avgLuminance": 0.9284,
+    "dominantColors": [
+      {
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 0.9055
+      },
+      {
+        "rgb": [
+          26,
+          26,
+          26
+        ],
+        "ratio": 0.0602
+      },
+      {
+        "rgb": [
+          126,
+          127,
+          129
+        ],
+        "ratio": 0.0157
+      },
+      {
+        "rgb": [
+          208,
+          209,
+          209
+        ],
+        "ratio": 0.01
+      },
+      {
+        "rgb": [
+          155,
+          156,
+          156
+        ],
+        "ratio": 0.0085
+      }
+    ],
+    "edgeDensity": 0.0167
+  },
+  "AHN-00049": {
+    "image": "data/images/AHN-00049.jpg",
+    "width": 400,
+    "height": 586,
+    "aspectRatio": 0.6826,
+    "avgRGB": [
+      218,
+      218,
+      218
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.8549
+    ],
+    "avgLuminance": 0.8674,
+    "dominantColors": [
+      {
+        "rgb": [
+          241,
+          241,
+          240
+        ],
+        "ratio": 0.8944
+      },
+      {
+        "rgb": [
+          41,
+          41,
+          41
+        ],
+        "ratio": 0.0893
+      },
+      {
+        "rgb": [
+          150,
+          150,
+          150
+        ],
+        "ratio": 0.0125
+      },
+      {
+        "rgb": [
+          212,
+          212,
+          211
+        ],
+        "ratio": 0.0038
+      }
+    ],
+    "edgeDensity": 0.0264
+  },
+  "AHN-00050": {
+    "image": "data/images/AHN-00050.jpg",
+    "width": 400,
+    "height": 585,
+    "aspectRatio": 0.6838,
+    "avgRGB": [
+      216,
+      216,
+      215
+    ],
+    "avgHSL": [
+      60,
+      0.0127,
+      0.8451
+    ],
+    "avgLuminance": 0.8568,
+    "dominantColors": [
+      {
+        "rgb": [
+          241,
+          240,
+          240
+        ],
+        "ratio": 0.8775
+      },
+      {
+        "rgb": [
+          48,
+          48,
+          48
+        ],
+        "ratio": 0.1103
+      },
+      {
+        "rgb": [
+          202,
+          202,
+          201
+        ],
+        "ratio": 0.0076
+      },
+      {
+        "rgb": [
+          177,
+          177,
+          177
+        ],
+        "ratio": 0.0046
+      }
+    ],
+    "edgeDensity": 0.032
+  },
+  "AHN-00051": {
+    "image": "data/images/AHN-00051.jpg",
+    "width": 400,
+    "height": 587,
+    "aspectRatio": 0.6814,
+    "avgRGB": [
+      206,
+      206,
+      206
+    ],
+    "avgHSL": [
+      0,
+      0,
+      0.8078
+    ],
+    "avgLuminance": 0.835,
+    "dominantColors": [
+      {
+        "rgb": [
+          244,
+          244,
+          243
+        ],
+        "ratio": 0.8193
+      },
+      {
+        "rgb": [
+          38,
+          38,
+          38
+        ],
+        "ratio": 0.1368
+      },
+      {
+        "rgb": [
+          207,
+          207,
+          207
+        ],
+        "ratio": 0.0306
+      },
+      {
+        "rgb": [
+          166,
+          166,
+          166
+        ],
+        "ratio": 0.0134
+      }
+    ],
+    "edgeDensity": 0.0176
+  }
+}

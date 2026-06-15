@@ -1,0 +1,84 @@
+/* 상세 — 같은 단색 #111. 메인은 큰 이미지 + 메타 dl. 클릭 = 원본 크기 zoom 토글. */
+
+header .nav { margin-left: auto; display: flex; gap: 16px; align-items: baseline; }
+header .ds-label { color: #111; }   /* dataset 라벨 (D053) */
+
+.layout-detail main {
+  padding: 32px var(--pad);
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+#hero {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  max-height: calc(100vh - 113px);
+  width: auto;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+
+/* 이미지 메타 부재 작품 — placeholder. 회색 박스 + '이미지 없음' (D067) */
+#hero.hero-empty {
+  flex: 1 1 auto;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f3f3;
+  border: 1px solid #ddd;
+  color: #888;
+  cursor: default;
+}
+
+/* zoom 모드: main을 풀스크린 스크롤 컨테이너로, hero는 원본 사이즈, drag pan 가능 */
+.layout-detail main.zoomed {
+  position: fixed;
+  top: 49px; right: 0; bottom: 0; left: 0;
+  padding: 0;
+  background: #fff;
+  overflow: auto;
+  z-index: 10;
+  display: block;
+  cursor: grab;
+}
+.layout-detail main.zoomed.grabbing { cursor: grabbing; }
+.layout-detail main.zoomed #meta { display: none; }
+.layout-detail main.zoomed #hero {
+  max-width: none;
+  max-height: none;
+  width: auto;
+  height: auto;
+  cursor: zoom-out;
+}
+
+/* 메타 layout — D049 baseline·14px·1.5 일관. 라벨 폭 auto(가장 긴 것 기준), value 줄바꿈 자연 */
+#meta {
+  flex: 0 0 280px;
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 16px;
+  row-gap: 6px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+#meta dt { color: #111; }
+#meta dd { color: #111; word-break: keep-all; }
+
+/* 도미넌트 컬러 swatch — 5색 가로 띠, 각 너비는 ratio (D004 데이터) */
+#meta dd.swatch {
+  display: flex;
+  width: 100%;
+  height: 18px;
+}
+#meta dd.swatch span {
+  display: block;
+  height: 100%;
+}
+
+/* 시리즈 위치 / 면적 비교 — 그저 텍스트 dd. mute 표시 없이 같은 색. */
+#meta dd.note { color: #111; }
