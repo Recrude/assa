@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 차이</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <span class="grp"><span class="lab">연산</span><span id="ops" class="opts"></span></span>
+    <span class="sep" aria-hidden="true"></span>
+    <span class="grp"><span class="lab">A</span><select id="aSel"></select></span>
+    <span class="grp"><span class="lab">B</span><select id="bSel"></select></span>
+  </header>
+  <main>
+    <div id="caption" class="caption">—</div>
+    <div class="trio">
+      <figure><img id="aImg" class="comp" alt=""><figcaption id="aCap" class="muted"></figcaption></figure>
+      <figure><canvas id="diff" class="comp"></canvas><figcaption class="muted">차이</figcaption></figure>
+      <figure><img id="bImg" class="comp" alt=""><figcaption id="bCap" class="muted"></figcaption></figure>
+    </div>
+    <div class="hint">가운데 = 두 묶음 합성의 차이 — 밝을수록 그 자리에서 A와 B가 다름.</div>
+  </main>
+  <script type="module" src="main.js"></script>
+  <script src="../nav.js"></script>
+</body>
+</html>

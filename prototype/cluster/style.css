@@ -1,0 +1,63 @@
+/* 무리 — 3D 깊이 장. 브루탈 토큰(흰 바탕·#111·#999, 14px, ag최정호체) 유지. */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  height: 100%;
+  font-family: "agchoijeongho-screen", "Noto Serif KR", "Apple SD Gothic Neo", -apple-system, serif;
+  font-size: 14px; line-height: 1.5; color: #111; background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+body { display: flex; flex-direction: column; overflow: hidden; }
+
+/* 데이터셋 토글 바 (nav 바로 아래) */
+.dsbar {
+  display: flex; align-items: baseline; gap: 8px 12px; flex-wrap: wrap;
+  padding: 10px 16px; border-bottom: 1px solid #111; background: #fff;
+  flex: 0 0 auto;
+}
+.dsbar .lab { color: #999; margin-right: 4px; }
+.dsbar a {
+  color: #999; cursor: pointer; white-space: nowrap;
+  text-underline-offset: 4px;
+}
+.dsbar a:hover { color: #111; }
+.dsbar a.active { color: #111; text-decoration: underline; }
+
+/* 무대 */
+.stage { position: relative; flex: 1 1 auto; min-height: 0; }
+#gl { display: block; width: 100%; height: 100%; cursor: grab; }
+#gl.grabbing { cursor: grabbing; }
+#gl.pickable { cursor: pointer; }
+
+/* 오버레이 */
+.cap {
+  position: absolute; left: 16px; bottom: 14px; max-width: 70%;
+  color: #999; pointer-events: none; user-select: none;
+}
+.cap b { color: #111; font-weight: 400; }
+.cap .hv { color: #111; }
+.hint {
+  position: absolute; right: 16px; bottom: 14px;
+  color: #999; pointer-events: none; user-select: none;
+}
+.loading {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  color: #999; pointer-events: none;
+}
+
+/* 상세 패널 */
+.panel {
+  position: absolute; right: 16px; top: 16px; width: 240px;
+  background: #fff; border: 1px solid #111; padding: 12px 14px;
+}
+.panel[hidden] { display: none; }
+.panel .pt { color: #111; margin-bottom: 8px; }
+.panel .pr { color: #999; display: flex; gap: 8px; }
+.panel .pr .k { width: 60px; flex: 0 0 auto; white-space: nowrap; }
+.panel .pr .v { color: #111; }
+.panel .px { color: #999; cursor: pointer; margin-top: 10px; text-underline-offset: 4px; }
+.panel .px:hover { color: #111; text-decoration: underline; }
+
+@media (max-width: 600px) {
+  .hint { display: none; }
+  .panel { width: 200px; }
+}

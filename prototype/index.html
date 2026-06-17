@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 실험 인덱스</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { font-family: "agchoijeongho-screen", "Noto Serif KR", "Apple SD Gothic Neo", -apple-system, serif; font-size: 14px; line-height: 1.5; color: #111; background: #fff; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    main { max-width: 720px; padding: 32px 16px 64px; }
+    h1 { font-size: 14px; font-weight: 400; margin-bottom: 8px; }
+    .lead { color: #999; margin-bottom: 32px; }
+    .group { margin-bottom: 32px; }
+    .group > .gh { color: #999; margin-bottom: 8px; }
+    .group > .gh b { color: #111; font-weight: 400; }
+    ul { list-style: none; }
+    li { display: flex; gap: 12px; align-items: baseline; padding: 6px 0; }
+    li a.name { width: 96px; flex: 0 0 auto; text-underline-offset: 4px; }
+    li a.name:hover { text-decoration: underline; }
+    li .desc { color: #999; }
+    .soon { color: #999; }
+    .tag { color: #999; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>안상수 아카이브 — 실험 인덱스</h1>
+    <p class="lead">하나의 아카이브를 여러 방식으로 보고, 다루고, 논다. 같은 1000점, 다른 동사.<br>실험은 <b style="color:#111">[기법] × [데이터셋]</b> — 같은 인터랙션을 11개 아카이브로 옮겨가며 본다.</p>
+
+    <div class="group">
+      <div class="gh"><b>아카이브</b> — 작품을 줄 세운다</div>
+      <ul>
+        <li><a class="name" href="sort/">정렬</a><span class="desc">12축으로 다시 줄 세우기 (+상세·실제크기)</span></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <div class="gh"><b>실험_01</b> — 새 기법 <span class="tag">· 데이터셋 토글</span></div>
+      <ul>
+        <li><a class="name" href="cluster/">무리</a><span class="desc">작품을 3D 깊이 장에 띄워 닮은 것끼리 모인 군집으로 — 날아 들어가며 (데이터셋마다 다른 형태 · Three.js)</span></li>
+        <li><a class="name" href="throw/">던지기</a><span class="desc">작품을 물리 바디로 — 집어 던지면 날아가 부딪히고 쌓인다 (matter.js)</span></li>
+        <li><a class="name" href="type/">글</a><span class="desc">안상수체 글자를 입자로 — 문지르면 흩어졌다(자유로운 형) 놓으면 다시 글자로. 글자·획 모핑</span></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <div class="gh"><b>실험_02</b> — 배열·견주기</div>
+      <ul>
+        <li><a class="name" href="mosaic/">모자이크</a><span class="desc">작품 타일로 글자·형을 짓기</span></li>
+        <li><a class="name" href="lens/">렌즈</a><span class="desc">색·명도·시간·시리즈로 재배열 (캔버스 morph)</span></li>
+        <li><a class="name" href="variation/">변주</a><span class="desc">한 낱말의 변주를 스크럽으로 비교 (홀려라 23…)</span></li>
+        <li><a class="name" href="difference/">차이</a><span class="desc">두 묶음의 합성을 빼서 무엇이 다른지 (홀려라↔멋)</span></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <div class="gh"><b>실험_03</b> — 합성·만지기</div>
+      <ul>
+        <li><a class="name" href="synthesis/">합성</a><span class="desc">작품 묶음을 픽셀 연산으로 포개 공통 골격을 봄 (중앙값·먹밀도·윤곽·편차·영역·정합)</span></li>
+        <li><a class="name" href="unfold/">풀어보기</a><span class="desc">합쳐진 원형을 커서로 풀어 여럿을 드러냄 (하나↔여럿)</span></li>
+        <li><a class="name" href="layers/">쌓기</a><span class="desc">한 낱말의 변주를 겹쳐 쌓아 닿은 영역을 봄 (그는 정확히 반복 안 함)</span></li>
+        <li><a class="name" href="between/">사이</a><span class="desc">드래그로 낱말 원형 사이를 연속 morph</span></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <div class="gh"><b>실험_04</b> — 감상·환원·측정</div>
+      <ul>
+        <li><a class="name" href="cinema/">한 점</a><span class="desc">전작을 한 점씩, 감상 모드 (섞기·재생)</span></li>
+        <li><a class="name" href="palette/">팔레트</a><span class="desc">작품을 색으로 환원한 색 퀼트</span></li>
+        <li><a class="name" href="measurements/">측정</a><span class="desc">아카이브의 객관 지문 — 명도·채도·비율·크기·엣지 분포</span></li>
+      </ul>
+    </div>
+
+    <p class="soon">먹(GLSL 번짐)은 메뉴에서 잠시 뺌 — 파일은 보존. 다음 후보: 연속장(결) · 흐름장 · 키네틱 타입 …</p>
+  </main>
+  <script src="nav.js"></script>
+</body>
+</html>

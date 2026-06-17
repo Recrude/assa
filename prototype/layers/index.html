@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 쌓기</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="brand-group">
+      <a class="brand author" href="https://vvi.kr/assa" target="_blank" rel="noopener">안상수</a>
+    </span>
+    <span class="readout">한 낱말의 변주를 겹쳐 쌓는다 — <span id="count">—</span></span>
+  </header>
+  <main>
+    <aside id="lexicon" aria-label="낱말 사전"></aside>
+    <section id="viewer">
+      <div id="word-head">
+        <span id="word-title">—</span>
+        <span id="word-count" class="muted"></span>
+        <span class="modes" role="group" aria-label="겹침 방식">
+          <a id="mode-avg" class="mode active" role="button" tabindex="0">평균</a>
+          <a id="mode-mul" class="mode" role="button" tabindex="0">합집합</a>
+        </span>
+      </div>
+      <div id="stage">
+        <canvas id="canvas" aria-label="쌓인 변주"></canvas>
+        <div id="empty" class="muted">낱말을 고르세요</div>
+      </div>
+      <div class="ctl">
+        <span id="kread" class="muted">쌓기 0 / 0</span>
+        <input id="scrub" class="scrub" type="range" min="1" max="1" step="1" value="1" aria-label="쌓는 개수">
+      </div>
+      <div id="caption" class="caption muted">겹쳐 쌓을수록 그 낱말이 닿은 전 영역이 드러난다. 정작 모든 변주가 겹치는 자리는 거의 없다 — 같은 낱말도 매번 새로 짓는다.</div>
+      <div id="strip" class="strip"></div>
+    </section>
+  </main>
+  <script type="module" src="main.js"></script>
+  <script src="../nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+/* 측정 — 전작의 객관적 지문. 정보 디자인: 분포 한 줄 = 라벨 · 히스토그램 · 최소·중앙값·최대.
+   브루탈 톤(#fff/#111/#999/#ddd 헤어라인)만. radius/shadow/gradient 없음. 간격 8px 단위. */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  font-family: "agchoijeongho-screen", "Noto Serif KR", "Apple SD Gothic Neo", -apple-system, serif;
+  font-size: 14px; font-weight: 400; line-height: 1.4; color: #111; background: #fff;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+}
+body { min-height: 100vh; display: flex; flex-direction: column; }
+a { color: inherit; text-decoration: none; }
+
+/* ── 헤더 ───────────────────────────────────────────────── */
+header {
+  flex: 0 0 auto; display: flex; align-items: baseline; gap: 8px 24px;
+  padding: 16px; border-bottom: 1px solid #111; flex-wrap: wrap;
+}
+header h1 { font-size: 14px; font-weight: 400; }
+.lead { color: #999; flex: 1 1 240px; min-width: 0; }
+.readout { color: #999; white-space: nowrap; }
+
+/* ── 본문 ───────────────────────────────────────────────── */
+main { flex: 1 1 auto; }
+.status { padding: 16px; color: #999; }
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 0;
+}
+/* 헤어라인으로만 칸 구분 — 위/왼쪽 한 변씩만 그어 격자가 한 겹으로 보이게 */
+.metric {
+  padding: 24px 16px 16px;
+  border-top: 1px solid #ddd;
+  border-left: 1px solid #ddd;
+  min-width: 0;
+}
+/* 첫 행은 헤더의 #111 선이 있으니 위 헤어라인 생략 */
+.metric.row-first { border-top: none; }
+/* 각 행 첫 칸은 왼쪽 헤어라인 생략 */
+.metric.col-first { border-left: none; }
+
+.metric .head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 4px; }
+.metric .idx { color: #999; font-variant-numeric: tabular-nums; }
+.metric .name { color: #111; }
+.metric .unit { color: #999; }
+.metric .note { color: #999; margin-bottom: 16px; min-height: calc(1.4em * 2); }
+
+/* ── 히스토그램(SVG) ────────────────────────────────────── */
+.chart { width: 100%; display: block; }
+.chart .bar { fill: #111; }
+.chart .bar.empty { fill: #ddd; }
+.chart .bar:hover { fill: #999; }
+.chart .baseline { stroke: #111; stroke-width: 1; shape-rendering: crispEdges; }
+.chart .tick { stroke: #ddd; stroke-width: 1; shape-rendering: crispEdges; }
+.chart .ticklabel { fill: #999; font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart .divider { stroke: #999; stroke-width: 1; shape-rendering: crispEdges; }
+.chart .divlabel { fill: #999; font-size: 11px; }
+
+/* ── 비율 막대(무채색/유채색) ───────────────────────────── */
+.propbar { display: flex; width: 100%; height: 16px; margin-bottom: 8px; }
+.propbar .seg-achro { background: #111; }
+.propbar .seg-chro { background: #fff; border: 1px solid #111; border-left: none; }
+.proplabels { display: flex; justify-content: space-between; margin-bottom: 16px; }
+.proplabels .l { color: #111; }
+.proplabels .r { color: #999; }
+
+/* 유채색 색상(hue) 분포 — 무채색 칸 안의 보조 정보 */
+.huewrap { margin-top: 8px; }
+.huewrap .sublabel { color: #999; margin-bottom: 4px; }
+
+/* ── 판독(readout) ──────────────────────────────────────── */
+.stats {
+  display: flex; gap: 24px; margin-top: 12px;
+  border-top: 1px solid #ddd; padding-top: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.stats .s { display: flex; flex-direction: column; gap: 2px; }
+.stats .s .k { color: #999; font-size: 11px; }
+.stats .s .v { color: #111; }
+
+/* ── 호버 판독값(차트 위) ───────────────────────────────── */
+.metric .hover {
+  color: #999; font-variant-numeric: tabular-nums;
+  min-height: 1.4em; margin-top: 4px;
+}
+.metric .hover.on { color: #111; }

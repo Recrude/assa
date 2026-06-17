@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 무리</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dsbar">
+    <span class="lab">데이터셋</span>
+    <span id="ds-list"></span>
+  </div>
+
+  <div class="stage">
+    <canvas id="gl"></canvas>
+    <div class="cap" id="cap"></div>
+    <div class="hint">끌어 돌리기 · 스크롤 확대 · 작품 클릭</div>
+    <div class="panel" id="panel" hidden></div>
+    <div class="loading" id="loading">불러오는 중…</div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+  <script src="../nav.js"></script>
+</body>
+</html>

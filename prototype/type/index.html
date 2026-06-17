@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 글</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dsbar">
+    <span class="lab">글자</span><span id="glyphs"></span>
+    <span class="sep">·</span>
+    <span class="lab">획</span><span id="weights"></span>
+  </div>
+
+  <div class="stage">
+    <canvas id="cv"></canvas>
+    <div class="cap" id="cap"></div>
+    <div class="hint">문지르면 흩어지고 · 놓으면 다시 모인다 · 누르면 터진다</div>
+    <div class="loading" id="loading">안상수체 불러오는 중…</div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+  <script src="../nav.js"></script>
+</body>
+</html>

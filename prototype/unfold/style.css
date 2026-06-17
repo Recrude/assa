@@ -1,0 +1,40 @@
+/* 풀어보기 — 합쳐진 한 형태(하나) 아래 여럿이 있다. 커서가 닿는 곳이 여럿으로 풀린다.
+   브루탈 톤: #fff / #111 / #999 만. radius·shadow·gradient 없음. 8px 격자. */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  height: 100%;
+  font-family: "agchoijeongho-screen", "Noto Serif KR", "Apple SD Gothic Neo", -apple-system, serif;
+  font-size: 14px; font-weight: 400; line-height: 1.4; color: #111; background: #fff;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+}
+body { display: flex; flex-direction: column; }
+
+.bar {
+  display: flex; align-items: baseline; gap: 24px; flex-wrap: wrap;
+  padding: 16px; border-bottom: 1px solid #111; flex: 0 0 auto;
+}
+.grp { display: flex; align-items: baseline; gap: 12px; }
+.lab { color: #999; }
+.opts { display: flex; gap: 16px; flex-wrap: wrap; }
+.opts a { cursor: pointer; color: #999; white-space: nowrap; }
+.opts a.on { color: #111; text-decoration: underline; text-underline-offset: 4px; }
+.opts a:hover { color: #111; }
+.opts a .n { color: #bbb; }
+.sep { width: 1px; align-self: stretch; background: #ddd; }
+
+main { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.stage {
+  position: relative; flex: 1 1 auto; min-height: 0;
+  border-bottom: 1px solid #111;
+}
+#c { display: block; width: 100%; height: 100%; cursor: crosshair; touch-action: none; }
+
+.msg {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  text-align: center; color: #999; padding: 16px;
+}
+
+.caption {
+  flex: 0 0 auto; padding: 16px; text-align: center; color: #999;
+}
+.caption b { color: #111; font-weight: 400; }

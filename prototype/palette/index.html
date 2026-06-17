@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 팔레트</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>팔레트</h1>
+    <span class="lead">한 작품을 그 색으로만 — 지배색을 가로 띠로 쌓아 본 전작.</span>
+    <div class="controls" role="group" aria-label="정렬">
+      <span class="ctl-label">정렬</span>
+      <button class="ord" data-order="hue" aria-pressed="false">색상</button>
+      <button class="ord" data-order="lum" aria-pressed="false">명도</button>
+      <button class="ord" data-order="id" aria-pressed="true">작품순</button>
+    </div>
+    <span class="readout"><span id="count">—</span> · <span id="chroma">—</span></span>
+  </header>
+
+  <main id="stage">
+    <div id="quilt" class="quilt" aria-label="색 팔레트 격자"></div>
+    <p id="status" class="status" aria-live="polite"></p>
+  </main>
+
+  <div id="preview" class="preview" aria-hidden="true">
+    <img id="preview-img" alt="">
+    <div id="preview-cap" class="preview-cap"></div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+  <script src="../nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+/* 한 점 — 한 번에 한 작품만, 천천히 응시한다. 브루탈 톤(#fff/#111/#999), 14px. */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  font-family: "agchoijeongho-screen", "Noto Serif KR", "Apple SD Gothic Neo", -apple-system, serif;
+  font-size: 14px; font-weight: 400; line-height: 1.4; color: #111; background: #fff;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+}
+/* nav.js 가 body 맨 위에 메뉴 바를 주입한다. 본문은 그 아래로 흐른다. */
+body { min-height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+button { font: inherit; color: inherit; }
+.muted { color: #999; }
+
+/* 무대 — 메뉴 바를 뺀 나머지 전부 */
+#stage {
+  flex: 1 1 auto; position: relative; min-height: 0; overflow: hidden;
+  background: #fff;
+}
+
+/* 두 겹 이미지 — 넉넉한 여백 안에서 contain. 겹쳐두고 투명도로 크로스페이드 */
+.layer {
+  position: absolute; inset: 64px 64px 112px 64px;
+  width: auto; height: auto; max-width: calc(100% - 128px); max-height: calc(100% - 176px);
+  margin: auto; object-fit: contain; object-position: center;
+  opacity: 0; transition: opacity 500ms ease;
+  pointer-events: none; user-select: none;
+}
+
+/* 상태(로딩/오류) — 화면 정중앙 */
+.status {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  text-align: center; padding: 24px; pointer-events: none;
+}
+.status.hidden { display: none; }
+
+/* 작품 정보 — 하단 가운데, 은은하게 */
+.meta {
+  position: absolute; left: 0; right: 0; bottom: 64px; z-index: 2;
+  text-align: center; padding: 0 64px; pointer-events: none;
+}
+.meta-title { color: #111; }
+.meta-line { margin-top: 8px; }
+
+/* 조작부 — 좌하단, 최소한 */
+.controls {
+  position: absolute; left: 16px; bottom: 16px; z-index: 3;
+  display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;
+}
+.controls button {
+  background: none; border: 0; padding: 0; cursor: pointer;
+  color: #999; white-space: nowrap;
+}
+.controls button:hover { color: #111; }
+.controls button.active { color: #111; text-decoration: underline; text-underline-offset: 4px; }
+.counter { white-space: nowrap; }
+
+/* 좁은 화면 — 여백을 줄여 작품을 더 키운다 */
+@media (max-width: 640px) {
+  .layer { inset: 24px 24px 96px 24px; max-width: calc(100% - 48px); max-height: calc(100% - 120px); }
+  .meta { bottom: 56px; padding: 0 24px; }
+}

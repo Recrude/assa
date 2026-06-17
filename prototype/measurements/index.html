@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 측정</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>측정</h1>
+    <span class="lead">전작의 객관적 지문 — 명도·채도·비율·크기·엣지 밀도의 분포. 해석이 아니라 수치.</span>
+    <span class="readout"><span id="count">—</span></span>
+  </header>
+
+  <main id="stage">
+    <p id="status" class="status" aria-live="polite">불러오는 중…</p>
+    <div id="metrics" class="metrics" hidden></div>
+  </main>
+
+  <script type="module" src="main.js"></script>
+  <script src="../nav.js"></script>
+</body>
+</html>

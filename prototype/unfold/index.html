@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 풀어보기</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <span class="grp"><span class="lab">묶음</span><span id="subsets" class="opts"></span></span>
+    <span class="sep" aria-hidden="true"></span>
+    <span class="grp"><span class="lab">연산</span><span id="ops" class="opts"></span></span>
+  </header>
+  <main>
+    <div class="stage">
+      <canvas id="c"></canvas>
+      <div id="msg" class="msg" hidden></div>
+    </div>
+    <div id="caption" class="caption">합쳐진 한 형태 아래 여럿이 있다 — 커서로 풀어보세요.</div>
+  </main>
+  <script type="module" src="main.js"></script>
+  <script src="../nav.js"></script>
+</body>
+</html>

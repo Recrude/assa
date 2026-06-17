@@ -1,0 +1,30 @@
+/* 차이 — 두 묶음의 합성을 빼서 무엇이 다른지. 브루탈 톤(#fff/#111/#999). */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  font-family: "agchoijeongho-screen", "Noto Serif KR", "Apple SD Gothic Neo", -apple-system, serif;
+  font-size: 14px; font-weight: 400; line-height: 1.4; color: #111; background: #fff;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+}
+.muted { color: #999; }
+
+.bar { display: flex; align-items: baseline; gap: 24px; flex-wrap: wrap; padding: 16px; border-bottom: 1px solid #111; }
+.grp { display: flex; align-items: baseline; gap: 12px; }
+.lab { color: #999; }
+.opts { display: flex; gap: 16px; flex-wrap: wrap; }
+.opts a { cursor: pointer; color: #999; white-space: nowrap; }
+.opts a.on { color: #111; text-decoration: underline; text-underline-offset: 4px; }
+.opts a:hover { color: #111; }
+.sep { width: 1px; align-self: stretch; background: #ddd; }
+select { font: inherit; color: inherit; background: none; border: 1px solid #111; padding: 4px 8px; border-radius: 0; }
+
+main { padding: 24px 16px 48px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.caption { text-align: center; color: #999; }
+.caption b { color: #111; font-weight: 400; }
+
+.trio { display: flex; gap: 24px; align-items: flex-start; justify-content: center; flex-wrap: wrap; }
+figure { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 0; }
+.comp { max-height: 46vh; max-width: 30vw; width: auto; height: auto; display: block; }
+@media (max-width: 900px) { .comp { max-width: 84vw; } }
+figcaption { text-align: center; }
+
+.hint { color: #bbb; text-align: center; }

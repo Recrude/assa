@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 사이</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <span class="grp"><span class="lab">연산</span><span id="ops" class="opts"></span></span>
+    <span class="sep" aria-hidden="true"></span>
+    <span class="grp"><label class="chk"><input type="checkbox" id="incAll"> 전체 묶음 포함</label></span>
+  </header>
+
+  <main>
+    <div class="stage" id="stage">
+      <img id="imgA" class="layer" alt="">
+      <img id="imgB" class="layer" alt="">
+    </div>
+
+    <div id="span" class="span">—</div>
+
+    <div class="track-wrap">
+      <div id="track" class="track" tabindex="0" role="slider"
+           aria-label="낱말 사이 형태 스크럽" aria-valuemin="0" aria-valuenow="0">
+        <div id="fill" class="fill"></div>
+        <div id="ticks" class="ticks"></div>
+        <div id="handle" class="handle"></div>
+      </div>
+    </div>
+
+    <p class="caption">낱말과 낱말 <em>사이</em>의 형태를 건너본다 — 각 낱말묶음의 합성 원형을, 드래그로 끊김 없이 가로지른다.</p>
+    <p class="hint">손잡이를 끌거나 트랙을 누르세요 · ← → 미세 이동</p>
+  </main>
+
+  <script type="module" src="main.js"></script>
+  <script src="../nav.js"></script>
+</body>
+</html>

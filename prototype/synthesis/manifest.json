@@ -1,0 +1,151 @@
+{
+ "ops": [
+  {
+   "key": "median",
+   "label": "중앙값"
+  },
+  {
+   "key": "density",
+   "label": "먹 밀도"
+  },
+  {
+   "key": "edges",
+   "label": "윤곽"
+  },
+  {
+   "key": "range",
+   "label": "편차"
+  },
+  {
+   "key": "union",
+   "label": "영역"
+  },
+  {
+   "key": "reg",
+   "label": "정합"
+  }
+ ],
+ "subsets": [
+  {
+   "key": "all",
+   "label": "전체",
+   "count": 50,
+   "images": [
+    "data/images/AHN-00001.jpg",
+    "data/images/AHN-00002.jpg",
+    "data/images/AHN-00003.jpg",
+    "data/images/AHN-00004.jpg",
+    "data/images/AHN-00005.jpg",
+    "data/images/AHN-00006.jpg",
+    "data/images/AHN-00007.jpg",
+    "data/images/AHN-00008.jpg",
+    "data/images/AHN-00009.jpg",
+    "data/images/AHN-00010.jpg",
+    "data/images/AHN-00011.jpg",
+    "data/images/AHN-00012.jpg",
+    "data/images/AHN-00013.jpg",
+    "data/images/AHN-00015.jpg",
+    "data/images/AHN-00016.jpg",
+    "data/images/AHN-00017.jpg",
+    "data/images/AHN-00018.jpg",
+    "data/images/AHN-00019.jpg",
+    "data/images/AHN-00020.jpg",
+    "data/images/AHN-00021.jpg",
+    "data/images/AHN-00022.jpg",
+    "data/images/AHN-00023.jpg",
+    "data/images/AHN-00024.jpg",
+    "data/images/AHN-00025.jpg",
+    "data/images/AHN-00026.jpg",
+    "data/images/AHN-00027.jpg",
+    "data/images/AHN-00028.jpg",
+    "data/images/AHN-00029.jpg",
+    "data/images/AHN-00030.jpg",
+    "data/images/AHN-00031.jpg",
+    "data/images/AHN-00032.jpg",
+    "data/images/AHN-00033.jpg",
+    "data/images/AHN-00034.jpg",
+    "data/images/AHN-00035.jpg",
+    "data/images/AHN-00036.jpg",
+    "data/images/AHN-00037.jpg",
+    "data/images/AHN-00038.jpg",
+    "data/images/AHN-00039.jpg",
+    "data/images/AHN-00040.jpg",
+    "data/images/AHN-00041.jpg",
+    "data/images/AHN-00042.jpg",
+    "data/images/AHN-00043.jpg",
+    "data/images/AHN-00044.jpg",
+    "data/images/AHN-00045.jpg",
+    "data/images/AHN-00046.jpg",
+    "data/images/AHN-00047.jpg",
+    "data/images/AHN-00048.jpg",
+    "data/images/AHN-00049.jpg",
+    "data/images/AHN-00050.jpg",
+    "data/images/AHN-00051.jpg"
+   ]
+  },
+  {
+   "key": "t0",
+   "label": "홀려라",
+   "count": 23,
+   "images": [
+    "data/images/AHN-00001.jpg",
+    "data/images/AHN-00005.jpg",
+    "data/images/AHN-00007.jpg",
+    "data/images/AHN-00008.jpg",
+    "data/images/AHN-00009.jpg",
+    "data/images/AHN-00016.jpg",
+    "data/images/AHN-00017.jpg",
+    "data/images/AHN-00018.jpg",
+    "data/images/AHN-00019.jpg",
+    "data/images/AHN-00020.jpg",
+    "data/images/AHN-00021.jpg",
+    "data/images/AHN-00022.jpg",
+    "data/images/AHN-00023.jpg",
+    "data/images/AHN-00024.jpg",
+    "data/images/AHN-00025.jpg",
+    "data/images/AHN-00026.jpg",
+    "data/images/AHN-00027.jpg",
+    "data/images/AHN-00028.jpg",
+    "data/images/AHN-00029.jpg",
+    "data/images/AHN-00030.jpg",
+    "data/images/AHN-00031.jpg",
+    "data/images/AHN-00032.jpg",
+    "data/images/AHN-00046.jpg"
+   ]
+  },
+  {
+   "key": "t1",
+   "label": "멋",
+   "count": 7,
+   "images": [
+    "data/images/AHN-00039.jpg",
+    "data/images/AHN-00040.jpg",
+    "data/images/AHN-00041.jpg",
+    "data/images/AHN-00042.jpg",
+    "data/images/AHN-00043.jpg",
+    "data/images/AHN-00044.jpg",
+    "data/images/AHN-00045.jpg"
+   ]
+  },
+  {
+   "key": "t2",
+   "label": "생명평화무늬",
+   "count": 3,
+   "images": [
+    "data/images/AHN-00004.jpg",
+    "data/images/AHN-00011.jpg",
+    "data/images/AHN-00036.jpg"
+   ]
+  },
+  {
+   "key": "t3",
+   "label": "알파에서 히읗까지",
+   "count": 3,
+   "images": [
+    "data/images/AHN-00006.jpg",
+    "data/images/AHN-00034.jpg",
+    "data/images/AHN-00035.jpg"
+   ]
+  }
+ ]
+}

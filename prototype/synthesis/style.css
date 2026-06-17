@@ -1,0 +1,35 @@
+/* 합성 — 작품 묶음을 한 장에 포갠 집합적 합성. 브루탈 톤(#fff/#111/#999). */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  font-family: "agchoijeongho-screen", "Noto Serif KR", "Apple SD Gothic Neo", -apple-system, serif;
+  font-size: 14px; font-weight: 400; line-height: 1.4; color: #111; background: #fff;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+}
+
+.bar {
+  display: flex; align-items: baseline; gap: 24px; flex-wrap: wrap;
+  padding: 16px; border-bottom: 1px solid #111;
+}
+.grp { display: flex; align-items: baseline; gap: 12px; }
+.lab { color: #999; }
+.opts { display: flex; gap: 16px; flex-wrap: wrap; }
+.opts a { cursor: pointer; color: #999; white-space: nowrap; }
+.opts a.on { color: #111; text-decoration: underline; text-underline-offset: 4px; }
+.opts a:hover { color: #111; }
+.opts a .n { color: #bbb; }
+.sep { width: 1px; align-self: stretch; background: #ddd; }
+
+main { padding: 24px 16px 48px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.stage { width: 100%; display: flex; justify-content: center; }
+.composite { max-height: 56vh; max-width: min(560px, 92vw); width: auto; height: auto; display: block; }
+.caption { text-align: center; color: #999; }
+.caption b { color: #111; font-weight: 400; }
+.hint { color: #bbb; text-align: center; }
+
+.contrib {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 6px;
+  max-width: 920px; margin-top: 4px;
+}
+.contrib img {
+  height: 40px; width: auto; display: block; opacity: .85;
+}

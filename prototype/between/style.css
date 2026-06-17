@@ -1,0 +1,63 @@
+/* 사이 — 낱말묶음 합성 원형들 *사이*를 끊김 없이 건너본다. 브루탈 톤(#fff/#111/#999). */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  font-family: "agchoijeongho-screen", "Noto Serif KR", "Apple SD Gothic Neo", -apple-system, serif;
+  font-size: 14px; font-weight: 400; line-height: 1.4; color: #111; background: #fff;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+}
+
+.bar { display: flex; align-items: baseline; gap: 24px; flex-wrap: wrap; padding: 16px; border-bottom: 1px solid #111; }
+.grp { display: flex; align-items: baseline; gap: 12px; }
+.lab { color: #999; }
+.opts { display: flex; gap: 16px; flex-wrap: wrap; }
+.opts a { cursor: pointer; color: #999; white-space: nowrap; }
+.opts a.on { color: #111; text-decoration: underline; text-underline-offset: 4px; }
+.opts a:hover { color: #111; }
+.sep { width: 1px; align-self: stretch; background: #ddd; }
+.chk { color: #999; cursor: pointer; display: flex; align-items: baseline; gap: 6px; user-select: none; }
+.chk input { accent-color: #111; }
+
+main { padding: 24px 16px 48px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+
+/* 두 원형을 겹쳐 두고 투명도로 교차 — 그 사이 형태가 연속으로 드러난다. */
+.stage { position: relative; width: min(560px, 92vw); height: 56vh; }
+.layer {
+  position: absolute; inset: 0; margin: auto;
+  max-width: 100%; max-height: 100%; width: auto; height: auto; display: block;
+  -webkit-user-drag: none; user-select: none; pointer-events: none;
+}
+
+.span { text-align: center; color: #999; min-height: 1.4em; }
+.span b { color: #111; font-weight: 400; }
+.span .pct { color: #bbb; }
+
+.track-wrap { width: min(560px, 92vw); padding: 16px 0 24px; }
+.track {
+  position: relative; height: 1px; background: #111; margin: 24px 12px 0;
+  cursor: pointer; touch-action: none; outline: none;
+}
+.track:focus-visible { outline: 1px solid #111; outline-offset: 8px; }
+.fill { position: absolute; top: 0; left: 0; height: 1px; background: #111; }
+
+.ticks { position: absolute; top: 0; left: 0; right: 0; height: 0; }
+.tick { position: absolute; top: 0; transform: translateX(-50%); }
+.tick .dot { width: 1px; height: 9px; background: #999; margin: 0 auto; }
+.tick .name { margin-top: 8px; color: #999; white-space: nowrap; font-size: 13px; transform: translateX(-50%); position: absolute; left: 0; }
+.tick.near .dot { background: #111; }
+.tick.near .name { color: #111; }
+
+.handle {
+  position: absolute; top: 0; left: 0;
+  width: 16px; height: 16px; background: #fff; border: 1px solid #111; border-radius: 50%;
+  transform: translate(-50%, -50%); cursor: grab; touch-action: none;
+}
+.handle:active { cursor: grabbing; }
+
+.caption { text-align: center; color: #999; max-width: 520px; }
+.caption em { color: #111; font-style: normal; text-decoration: underline; text-underline-offset: 3px; }
+.hint { color: #bbb; text-align: center; }
+
+@media (max-width: 520px) {
+  .stage { height: 46vh; }
+  .tick .name { font-size: 12px; }
+}

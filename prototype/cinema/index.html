@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안상수 아카이브 — 한 점</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qal8fze.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&display=swap">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage">
+    <!-- 두 겹의 이미지로 부드러운 크로스페이드 -->
+    <img id="layA" class="layer" alt="">
+    <img id="layB" class="layer" alt="">
+    <div id="status" class="status muted">불러오는 중…</div>
+
+    <!-- 작품 정보 — 화면 하단에 은은하게 -->
+    <div id="meta" class="meta" aria-live="polite">
+      <div id="meta-title" class="meta-title">—</div>
+      <div id="meta-line" class="meta-line muted"></div>
+    </div>
+
+    <!-- 조작부 — 최소한의 브루탈 -->
+    <nav id="controls" class="controls" aria-label="조작">
+      <button id="prev" type="button">이전</button>
+      <button id="next" type="button">다음</button>
+      <button id="shuffle" type="button">섞기</button>
+      <button id="play" type="button" aria-pressed="false">재생</button>
+      <span id="counter" class="counter muted">—</span>
+    </nav>
+  </main>
+  <script type="module" src="main.js"></script>
+  <script src="../nav.js"></script>
+</body>
+</html>
