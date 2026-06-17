@@ -114,7 +114,7 @@ const conf = DATASET_CONF[ds] || DATASET_CONF.ahn;
     ['이력',   `<dd>${escapeHtml(w.history || '—')}</dd>`],
     ['명도',   `<dd>${w.v?.avgLuminance != null ? w.v.avgLuminance.toFixed(3) : '—'}</dd>`],
     ['색상',   `<dd>${w.v?.avgHSL ? `${Math.round(w.v.avgHSL[0])}° ${w.v.avgHSL[1].toFixed(2)} ${w.v.avgHSL[2].toFixed(2)}` : '—'}</dd>`],
-    ['엣지',   `<dd>${w.v?.edgeDensity != null ? w.v.edgeDensity.toFixed(3) : '—'}</dd>`],
+    ['복잡도', `<dd>${w.v?.edgeDensity != null ? w.v.edgeDensity.toFixed(3) : '—'}</dd>`],
     ['주색',   swatchHtml],
   ];
 

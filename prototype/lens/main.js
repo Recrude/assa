@@ -67,7 +67,7 @@ const LENSES = {
   '격자': { note: 'ID 순 격자 — 출발점', axis: '', layout: gridLayout },
   '시간': { note: '시기 → · 시리즈별 가로 띠', axis: 'x  시기(연·월) →', layout: timeLayout },
   '색':   { note: '무채색은 왼쪽 회색 띠, 유채색은 색상환', axis: 'x  색상(hue) →   ·   y  밝기 ↑', layout: colorLayout },
-  '명도×복잡': { note: '밝을수록 오른쪽, 복잡할수록 위', axis: 'x  명도 →   ·   y  엣지(복잡도) ↑', layout: featureLayout },
+  '명도×복잡': { note: '밝을수록 오른쪽, 복잡할수록 위', axis: 'x  명도 →   ·   y  복잡도 ↑', layout: featureLayout },
   '크기': { note: '실제 면적 비례', axis: '크기 = 실제 cm 면적', layout: sizeLayout },
   '무리': { note: '시리즈로 뭉침', axis: '', layout: clusterLayout },
 };

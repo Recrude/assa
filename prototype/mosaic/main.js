@@ -469,7 +469,7 @@ function drawAsciiCell(ctx, dx, dy, cellSize, dom) {
   ctx.fillText(ch, dx + cellSize / 2, dy + cellSize / 2);
 }
 
-// 엣지 — 작품 edgeDensity 기반 가로/세로 stroke. density 높을수록 십자 강조.
+// 윤곽 — 작품 edgeDensity 기반 가로/세로 stroke. density 높을수록 십자 강조.
 function drawEdgeCell(ctx, dx, dy, cellSize, dom, edgeDensity) {
   const ed = edgeDensity || 0;
   const len = Math.min(cellSize, cellSize * (0.3 + ed * 1.2));
@@ -685,7 +685,7 @@ function bindControls() {
     });
   });
 
-  // 셀 렌더 변주 — 사진/픽셀/도트/디더/아스키/엣지 (D066)
+  // 셀 렌더 변주 — 사진/픽셀/도트/디더/아스키/윤곽 (D066)
   document.getElementById('cell-mode').addEventListener('change', e => {
     state.cellMode = e.target.value;
     renderMosaic();

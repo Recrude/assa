@@ -339,13 +339,13 @@ function render(works, visual) {
     cards.push(card);
   }
 
-  // 5) 엣지 밀도 ───────────────────────────────────────────
+  // 5) 복잡도 ───────────────────────────────────────────
   {
     const vals = rows.map((r) => r.edge);
     const st = stats(vals);
     const hi = Math.max(0.1, Math.ceil(st.max * 10) / 10);
     const card = metricCard({
-      idx: '05', name: '엣지 밀도', unit: 'edgeDensity · 0–1',
+      idx: '05', name: '복잡도', unit: 'edgeDensity · 0–1',
       note: '윤곽선이 차지하는 비율. 낮을수록 단순하고 높을수록 복잡하다.',
     });
     const hov = hoverLine(card);
