@@ -4047,7 +4047,12 @@
     "series": "NNN",
     "title": "흙.속에는.봄의.식자가.있다.",
     "yearMonth": "2025.03",
-    "size": null,
+    "size": {
+      "widthCm": 70,
+      "heightCm": 100,
+      "canvas": null,
+      "raw": "70 × 100"
+    },
     "material": null,
     "installNote": null,
     "history": null,
