@@ -21,9 +21,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00001/c1ee16022e-1777255691/ahn-2024-cnv-069.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00001/c1ee16022e-1777255691/ahn-2024-cnv-069-400x.jpg",
-      "local": "data/images/AHN-00001.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00001/3c0eb89d8a-1777255691/ahn-2024-cnv-069.jpg",
+      "thumb": "/artworks/00001.jpg",
+      "local": "data/images/AHN-00001.jpg",
+      "status": "display"
     }
   },
   {
@@ -48,9 +49,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00002/57be130eb1-1777256117/ahn-2025-prt-009.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00002/57be130eb1-1777256117/ahn-2025-prt-009-400x.jpg",
-      "local": "data/images/AHN-00002.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00002/4ff60dd392-1777256117/ahn-2025-prt-009.jpg",
+      "thumb": "/artworks/00002.jpg",
+      "local": "data/images/AHN-00002.jpg",
+      "status": "display"
     }
   },
   {
@@ -75,9 +77,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00003/caec966c5f-1777262741/ahn-2024-pht-001.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00003/caec966c5f-1777262741/ahn-2024-pht-001-400x.jpg",
-      "local": "data/images/AHN-00003.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00003/2b2be6b520-1777262741/ahn-2024-pht-001.jpg",
+      "thumb": "/artworks/00003.jpg",
+      "local": "data/images/AHN-00003.jpg",
+      "status": "display"
     }
   },
   {
@@ -102,9 +105,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00004/f05a353392-1777263586/ahn-2025-cnv-053.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00004/f05a353392-1777263586/ahn-2025-cnv-053-400x.jpg",
-      "local": "data/images/AHN-00004.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00004/9d88075435-1777263586/ahn-2025-cnv-053.jpg",
+      "thumb": "/artworks/00004.jpg",
+      "local": "data/images/AHN-00004.jpg",
+      "status": "display"
     }
   },
   {
@@ -129,36 +133,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00005/56453aab23-1777264095/ahn-2024-cnv-001.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00005/56453aab23-1777264095/ahn-2024-cnv-001-400x.jpg",
-      "local": "data/images/AHN-00005.jpg"
-    }
-  },
-  {
-    "id": "AHN-00006",
-    "year": 2024,
-    "month": 4,
-    "type": "PNT",
-    "series": "HLR",
-    "title": "알파에서 히읗까지",
-    "yearMonth": "2024.04",
-    "size": {
-      "widthCm": 112.1,
-      "heightCm": 145.5,
-      "canvas": "80F",
-      "raw": "112.1 × 145.5 cm (80F)"
-    },
-    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
-    "installNote": null,
-    "history": "부산 OKNP 홀려라 개인전 출품",
-    "otherShows": null,
-    "memo": null,
-    "video": null,
-    "collection": "부산 OKNP (비공개)",
-    "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00006/df6f412e1a-1777264270/ahn-2024-cnv-030.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00006/df6f412e1a-1777264270/ahn-2024-cnv-030-400x.jpg",
-      "local": "data/images/AHN-00006.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00005/dec33ee757-1777264095/ahn-2024-cnv-001.jpg",
+      "thumb": "/artworks/00005.jpg",
+      "local": "data/images/AHN-00005.jpg",
+      "status": "display"
     }
   },
   {
@@ -183,9 +161,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00007/30363af7c6-1777264410/ahn-2024-cnv-042.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00007/30363af7c6-1777264410/ahn-2024-cnv-042-400x.jpg",
-      "local": "data/images/AHN-00007.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00007/cbb3b85173-1777264410/ahn-2024-cnv-042.jpg",
+      "thumb": "/artworks/00007.jpg",
+      "local": "data/images/AHN-00007.jpg",
+      "status": "display"
     }
   },
   {
@@ -210,9 +189,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00008/1a44a46be8-1777264617/ahn-2024-cnv-043.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00008/1a44a46be8-1777264617/ahn-2024-cnv-043-400x.jpg",
-      "local": "data/images/AHN-00008.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00008/eb90ec1224-1777264617/ahn-2024-cnv-043.jpg",
+      "thumb": "/artworks/00008.jpg",
+      "local": "data/images/AHN-00008.jpg",
+      "status": "display"
     }
   },
   {
@@ -237,9 +217,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00009/dd13b7a807-1777264845/ahn-2024-cnv-044.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00009/dd13b7a807-1777264845/ahn-2024-cnv-044-400x.jpg",
-      "local": "data/images/AHN-00009.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00009/32fd3e707d-1777264845/ahn-2024-cnv-044.jpg",
+      "thumb": "/artworks/00009.jpg",
+      "local": "data/images/AHN-00009.jpg",
+      "status": "display"
     }
   },
   {
@@ -264,9 +245,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00010/f9bee6064e-1777264946/ahn-2025-cnv-114.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00010/f9bee6064e-1777264946/ahn-2025-cnv-114-400x.jpg",
-      "local": "data/images/AHN-00010.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00010/ea326ee1f2-1777264946/ahn-2025-cnv-114.jpg",
+      "thumb": "/artworks/00010.jpg",
+      "local": "data/images/AHN-00010.jpg",
+      "status": "display"
     }
   },
   {
@@ -277,9 +259,7 @@
     "series": "LP",
     "title": "생명평화무늬",
     "yearMonth": "2025.01",
-    "size": {
-      "raw": "—"
-    },
+    "size": null,
     "material": "UV 인쇄된 캔버스에 아크릴 물감",
     "installNote": null,
     "history": "날개이상, 홀려라 홀리리로다 개인전 출품",
@@ -288,9 +268,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00011/4d35dcd22e-1777265110/ahn-2025-cnv-115.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00011/4d35dcd22e-1777265110/ahn-2025-cnv-115-400x.jpg",
-      "local": "data/images/AHN-00011.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00011/c94b824870-1777265110/ahn-2025-cnv-115.jpg",
+      "thumb": "/artworks/00011.jpg",
+      "local": "data/images/AHN-00011.jpg",
+      "status": "display"
     }
   },
   {
@@ -315,9 +296,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00012/2ed88c7654-1777265208/ahn-2025-cnv-118.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00012/2ed88c7654-1777265208/ahn-2025-cnv-118-400x.jpg",
-      "local": "data/images/AHN-00012.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00012/37753a94ca-1777265208/ahn-2025-cnv-118.jpg",
+      "thumb": "/artworks/00012.jpg",
+      "local": "data/images/AHN-00012.jpg",
+      "status": "display"
     }
   },
   {
@@ -342,9 +324,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00013/e596b1e919-1777265401/ahn-2024-cnv-086.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00013/e596b1e919-1777265401/ahn-2024-cnv-086-400x.jpg",
-      "local": "data/images/AHN-00013.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00013/65a70c23a6-1777265401/ahn-2024-cnv-086.jpg",
+      "thumb": "/artworks/00013.jpg",
+      "local": "data/images/AHN-00013.jpg",
+      "status": "display"
     }
   },
   {
@@ -369,9 +352,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00015/d9ca69a6b6-1777265592/ahn-2024-cnv-002.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00015/d9ca69a6b6-1777265592/ahn-2024-cnv-002-400x.jpg",
-      "local": "data/images/AHN-00015.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00015/e8f998559a-1777265592/ahn-2024-cnv-002.jpg",
+      "thumb": "/artworks/00015.jpg",
+      "local": "data/images/AHN-00015.jpg",
+      "status": "display"
     }
   },
   {
@@ -396,9 +380,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00016/d54af33d8f-1777267716/ahn-2024-cnv-003.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00016/d54af33d8f-1777267716/ahn-2024-cnv-003-400x.jpg",
-      "local": "data/images/AHN-00016.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00016/bc40b16ec5-1777267716/ahn-2024-cnv-003.jpg",
+      "thumb": "/artworks/00016.jpg",
+      "local": "data/images/AHN-00016.jpg",
+      "status": "display"
     }
   },
   {
@@ -423,9 +408,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00017/449e783a1e-1777267788/ahn-2024-cnv-004.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00017/449e783a1e-1777267788/ahn-2024-cnv-004-400x.jpg",
-      "local": "data/images/AHN-00017.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00017/0f1caf6419-1777267788/ahn-2024-cnv-004.jpg",
+      "thumb": "/artworks/00017.jpg",
+      "local": "data/images/AHN-00017.jpg",
+      "status": "display"
     }
   },
   {
@@ -450,9 +436,10 @@
     "video": null,
     "collection": "부산 OKNP (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00018/77a8335dba-1777268306/ahn-2024-cnv-005.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00018/77a8335dba-1777268306/ahn-2024-cnv-005-400x.jpg",
-      "local": "data/images/AHN-00018.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00018/4d22b4069a-1777268306/ahn-2024-cnv-005.jpg",
+      "thumb": "/artworks/00018.jpg",
+      "local": "data/images/AHN-00018.jpg",
+      "status": "display"
     }
   },
   {
@@ -477,9 +464,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00019/e48789312f-1777268418/ahn-2024-cnv-006.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00019/e48789312f-1777268418/ahn-2024-cnv-006-400x.jpg",
-      "local": "data/images/AHN-00019.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00019/1f559b98b5-1777268418/ahn-2024-cnv-006.jpg",
+      "thumb": "/artworks/00019.jpg",
+      "local": "data/images/AHN-00019.jpg",
+      "status": "display"
     }
   },
   {
@@ -504,9 +492,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00020/fba463e705-1777268600/ahn-2024-cnv-007.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00020/fba463e705-1777268600/ahn-2024-cnv-007-400x.jpg",
-      "local": "data/images/AHN-00020.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00020/2b65d52b46-1777268600/ahn-2024-cnv-007.jpg",
+      "thumb": "/artworks/00020.jpg",
+      "local": "data/images/AHN-00020.jpg",
+      "status": "display"
     }
   },
   {
@@ -531,9 +520,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00021/a91af600ba-1777268708/ahn-2024-cnv-008.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00021/a91af600ba-1777268708/ahn-2024-cnv-008-400x.jpg",
-      "local": "data/images/AHN-00021.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00021/218061ac15-1777268708/ahn-2024-cnv-008.jpg",
+      "thumb": "/artworks/00021.jpg",
+      "local": "data/images/AHN-00021.jpg",
+      "status": "display"
     }
   },
   {
@@ -558,9 +548,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00022/7a29caab6c-1777268892/ahn-2024-cnv-009.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00022/7a29caab6c-1777268892/ahn-2024-cnv-009-400x.jpg",
-      "local": "data/images/AHN-00022.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00022/0d0f837174-1777268892/ahn-2024-cnv-009.jpg",
+      "thumb": "/artworks/00022.jpg",
+      "local": "data/images/AHN-00022.jpg",
+      "status": "display"
     }
   },
   {
@@ -585,9 +576,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00023/2a394da368-1777269421/ahn-2024-cnv-010.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00023/2a394da368-1777269421/ahn-2024-cnv-010-400x.jpg",
-      "local": "data/images/AHN-00023.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00023/8d9fde705b-1777269421/ahn-2024-cnv-010.jpg",
+      "thumb": "/artworks/00023.jpg",
+      "local": "data/images/AHN-00023.jpg",
+      "status": "display"
     }
   },
   {
@@ -612,9 +604,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00024/d1d4b1d540-1777269702/ahn-2024-cnv-011.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00024/d1d4b1d540-1777269702/ahn-2024-cnv-011-400x.jpg",
-      "local": "data/images/AHN-00024.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00024/ab650fbbcb-1777269702/ahn-2024-cnv-011.jpg",
+      "thumb": "/artworks/00024.jpg",
+      "local": "data/images/AHN-00024.jpg",
+      "status": "display"
     }
   },
   {
@@ -639,9 +632,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00025/d6695283ee-1777269840/ahn-2024-cnv-012.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00025/d6695283ee-1777269840/ahn-2024-cnv-012-400x.jpg",
-      "local": "data/images/AHN-00025.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00025/fd047878ad-1777269840/ahn-2024-cnv-012.jpg",
+      "thumb": "/artworks/00025.jpg",
+      "local": "data/images/AHN-00025.jpg",
+      "status": "display"
     }
   },
   {
@@ -666,9 +660,10 @@
     "video": null,
     "collection": "부산 OKNP (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00026/f7987386ec-1777270014/ahn-2024-cnv-021.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00026/f7987386ec-1777270014/ahn-2024-cnv-021-400x.jpg",
-      "local": "data/images/AHN-00026.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00026/9098376fc8-1777270014/ahn-2024-cnv-021.jpg",
+      "thumb": "/artworks/00026.jpg",
+      "local": "data/images/AHN-00026.jpg",
+      "status": "display"
     }
   },
   {
@@ -693,9 +688,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00027/4ee0596268-1777270154/ahn-2024-cnv-022.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00027/4ee0596268-1777270154/ahn-2024-cnv-022-400x.jpg",
-      "local": "data/images/AHN-00027.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00027/c5c13e5224-1777270154/ahn-2024-cnv-022.jpg",
+      "thumb": "/artworks/00027.jpg",
+      "local": "data/images/AHN-00027.jpg",
+      "status": "display"
     }
   },
   {
@@ -720,9 +716,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00028/a41891630b-1777270256/ahn-2024-cnv-024.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00028/a41891630b-1777270256/ahn-2024-cnv-024-400x.jpg",
-      "local": "data/images/AHN-00028.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00028/c658f486b5-1777270256/ahn-2024-cnv-024.jpg",
+      "thumb": "/artworks/00028.jpg",
+      "local": "data/images/AHN-00028.jpg",
+      "status": "display"
     }
   },
   {
@@ -747,9 +744,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00029/58bd7eac4b-1777270354/ahn-2024-cnv-025.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00029/58bd7eac4b-1777270354/ahn-2024-cnv-025-400x.jpg",
-      "local": "data/images/AHN-00029.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00029/51fe57ac89-1777270354/ahn-2024-cnv-025.jpg",
+      "thumb": "/artworks/00029.jpg",
+      "local": "data/images/AHN-00029.jpg",
+      "status": "display"
     }
   },
   {
@@ -774,9 +772,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00030/715a0dde69-1777270450/ahn-2024-cnv-026.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00030/715a0dde69-1777270450/ahn-2024-cnv-026-400x.jpg",
-      "local": "data/images/AHN-00030.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00030/8d4df06abb-1777270450/ahn-2024-cnv-026.jpg",
+      "thumb": "/artworks/00030.jpg",
+      "local": "data/images/AHN-00030.jpg",
+      "status": "display"
     }
   },
   {
@@ -801,9 +800,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00031/f64ce9774c-1777270537/ahn-2024-cnv-027.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00031/f64ce9774c-1777270537/ahn-2024-cnv-027-400x.jpg",
-      "local": "data/images/AHN-00031.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00031/bdaf83cd74-1777270537/ahn-2024-cnv-027.jpg",
+      "thumb": "/artworks/00031.jpg",
+      "local": "data/images/AHN-00031.jpg",
+      "status": "display"
     }
   },
   {
@@ -828,9 +828,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00032/0787551f3e-1777270581/ahn-2024-cnv-028.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00032/0787551f3e-1777270581/ahn-2024-cnv-028-400x.jpg",
-      "local": "data/images/AHN-00032.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00032/6dbfd66099-1777270581/ahn-2024-cnv-028.jpg",
+      "thumb": "/artworks/00032.jpg",
+      "local": "data/images/AHN-00032.jpg",
+      "status": "display"
     }
   },
   {
@@ -855,9 +856,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00033/2701702974-1777270682/ahn-2024-cnv-029.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00033/2701702974-1777270682/ahn-2024-cnv-029-400x.jpg",
-      "local": "data/images/AHN-00033.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00033/3a63b8e0c9-1777270682/ahn-2024-cnv-029.jpg",
+      "thumb": "/artworks/00033.jpg",
+      "local": "data/images/AHN-00033.jpg",
+      "status": "display"
     }
   },
   {
@@ -865,7 +867,7 @@
     "year": 2024,
     "month": 4,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "알파에서 히읗까지",
     "yearMonth": "2024.04",
     "size": {
@@ -882,9 +884,10 @@
     "video": null,
     "collection": "부산 OKNP (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00034/6396b12cff-1777270814/ahn-2024-cnv-030.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00034/6396b12cff-1777270814/ahn-2024-cnv-030-400x.jpg",
-      "local": "data/images/AHN-00034.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00034/bd3ac9e56b-1777270814/ahn-2024-cnv-030.jpg",
+      "thumb": "/artworks/00034.jpg",
+      "local": "data/images/AHN-00034.jpg",
+      "status": "display"
     }
   },
   {
@@ -892,7 +895,7 @@
     "year": 2024,
     "month": 4,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "알파에서 히읗까지",
     "yearMonth": "2024.04",
     "size": {
@@ -909,9 +912,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00035/f47655edcb-1777270939/ahn-2024-cnv-031.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00035/f47655edcb-1777270939/ahn-2024-cnv-031-400x.jpg",
-      "local": "data/images/AHN-00035.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00035/c3862d014f-1777270939/ahn-2024-cnv-031.jpg",
+      "thumb": "/artworks/00035.jpg",
+      "local": "data/images/AHN-00035.jpg",
+      "status": "display"
     }
   },
   {
@@ -936,9 +940,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00036/64e320f79e-1777271080/ahn-2024-cnv-032.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00036/64e320f79e-1777271080/ahn-2024-cnv-032-400x.jpg",
-      "local": "data/images/AHN-00036.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00036/3886f11df9-1777271080/ahn-2024-cnv-032.jpg",
+      "thumb": "/artworks/00036.jpg",
+      "local": "data/images/AHN-00036.jpg",
+      "status": "display"
     }
   },
   {
@@ -946,7 +951,7 @@
     "year": 2024,
     "month": 3,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "쌍희.囍",
     "yearMonth": "2024.03",
     "size": {
@@ -963,9 +968,10 @@
     "video": null,
     "collection": "서울 OKNP (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00037/d83576dd99-1777271193/ahn-2024-cnv-033.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00037/d83576dd99-1777271193/ahn-2024-cnv-033-400x.jpg",
-      "local": "data/images/AHN-00037.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00037/c2f1c7c86a-1777271193/ahn-2024-cnv-033.jpg",
+      "thumb": "/artworks/00037.jpg",
+      "local": "data/images/AHN-00037.jpg",
+      "status": "display"
     }
   },
   {
@@ -973,7 +979,7 @@
     "year": 2024,
     "month": 3,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "쌍희.囍",
     "yearMonth": "2024.03",
     "size": {
@@ -990,9 +996,10 @@
     "video": null,
     "collection": "서울 OKNP (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00038/8c93f24f75-1777271309/ahn-2024-cnv-034-1.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00038/8c93f24f75-1777271309/ahn-2024-cnv-034-1-400x.jpg",
-      "local": "data/images/AHN-00038.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00038/edb2b970ae-1777271309/ahn-2024-cnv-034-1.jpg",
+      "thumb": "/artworks/00038.jpg",
+      "local": "data/images/AHN-00038.jpg",
+      "status": "display"
     }
   },
   {
@@ -1000,7 +1007,7 @@
     "year": 2024,
     "month": 2,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "멋",
     "yearMonth": "2024.02",
     "size": {
@@ -1017,9 +1024,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00039/ccda41167d-1777271402/ahn-2024-cnv-035.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00039/ccda41167d-1777271402/ahn-2024-cnv-035-400x.jpg",
-      "local": "data/images/AHN-00039.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00039/0a7cbf0440-1777271402/ahn-2024-cnv-035.jpg",
+      "thumb": "/artworks/00039.jpg",
+      "local": "data/images/AHN-00039.jpg",
+      "status": "display"
     }
   },
   {
@@ -1027,7 +1035,7 @@
     "year": 2024,
     "month": 2,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "멋",
     "yearMonth": "2024.02",
     "size": {
@@ -1044,9 +1052,10 @@
     "video": null,
     "collection": "부산 OKNP (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00040/27cfa912d5-1777271494/ahn-2024-cnv-036.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00040/27cfa912d5-1777271494/ahn-2024-cnv-036-400x.jpg",
-      "local": "data/images/AHN-00040.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00040/e217234812-1777271494/ahn-2024-cnv-036.jpg",
+      "thumb": "/artworks/00040.jpg",
+      "local": "data/images/AHN-00040.jpg",
+      "status": "display"
     }
   },
   {
@@ -1054,7 +1063,7 @@
     "year": 2024,
     "month": 2,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "멋",
     "yearMonth": "2024.02",
     "size": {
@@ -1071,9 +1080,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00041/cea8e6f7b9-1777271652/ahn-2024-cnv-037.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00041/cea8e6f7b9-1777271652/ahn-2024-cnv-037-400x.jpg",
-      "local": "data/images/AHN-00041.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00041/7f7e988810-1777271652/ahn-2024-cnv-037.jpg",
+      "thumb": "/artworks/00041.jpg",
+      "local": "data/images/AHN-00041.jpg",
+      "status": "display"
     }
   },
   {
@@ -1081,7 +1091,7 @@
     "year": 2024,
     "month": 2,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "멋",
     "yearMonth": "2024.02",
     "size": {
@@ -1098,9 +1108,10 @@
     "video": null,
     "collection": "서울 OKNP (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00042/aa2bbcce95-1777271730/ahn-2024-cnv-038.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00042/aa2bbcce95-1777271730/ahn-2024-cnv-038-400x.jpg",
-      "local": "data/images/AHN-00042.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00042/8707ef5bc3-1777271730/ahn-2024-cnv-038.jpg",
+      "thumb": "/artworks/00042.jpg",
+      "local": "data/images/AHN-00042.jpg",
+      "status": "display"
     }
   },
   {
@@ -1108,7 +1119,7 @@
     "year": 2024,
     "month": 2,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "멋",
     "yearMonth": "2024.02",
     "size": {
@@ -1125,9 +1136,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00043/4320353460-1777271816/ahn-2024-cnv-039.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00043/4320353460-1777271816/ahn-2024-cnv-039-400x.jpg",
-      "local": "data/images/AHN-00043.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00043/8b55941c68-1777271816/ahn-2024-cnv-039.jpg",
+      "thumb": "/artworks/00043.jpg",
+      "local": "data/images/AHN-00043.jpg",
+      "status": "display"
     }
   },
   {
@@ -1135,7 +1147,7 @@
     "year": 2024,
     "month": 2,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "멋",
     "yearMonth": "2024.02",
     "size": {
@@ -1152,9 +1164,10 @@
     "video": null,
     "collection": "서울 OKNP (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00044/0f47d13f1f-1777271904/ahn-2024-cnv-040.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00044/0f47d13f1f-1777271904/ahn-2024-cnv-040-400x.jpg",
-      "local": "data/images/AHN-00044.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00044/12984b1f25-1777271904/ahn-2024-cnv-040.jpg",
+      "thumb": "/artworks/00044.jpg",
+      "local": "data/images/AHN-00044.jpg",
+      "status": "display"
     }
   },
   {
@@ -1162,7 +1175,7 @@
     "year": 2024,
     "month": 2,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "멋",
     "yearMonth": "2024.02",
     "size": {
@@ -1179,9 +1192,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00045/4abac68874-1777271940/ahn-2024-cnv-041.jpeg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00045/4abac68874-1777271940/ahn-2024-cnv-041-400x.jpg",
-      "local": "data/images/AHN-00045.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00045/3da11cd709-1777271940/ahn-2024-cnv-041.jpeg",
+      "thumb": "/artworks/00045.jpg",
+      "local": "data/images/AHN-00045.jpg",
+      "status": "display"
     }
   },
   {
@@ -1206,9 +1220,10 @@
     "video": null,
     "collection": null,
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00046/eee1ebf074-1777272041/ahn-2024-cnv-045.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00046/eee1ebf074-1777272041/ahn-2024-cnv-045-400x.jpg",
-      "local": "data/images/AHN-00046.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00046/ae64cc3ff6-1777272041/ahn-2024-cnv-045.jpg",
+      "thumb": "/artworks/00046.jpg",
+      "local": "data/images/AHN-00046.jpg",
+      "status": "display"
     }
   },
   {
@@ -1233,9 +1248,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00047/95f4a94596-1777272274/ahn-2025-cnv-129-1.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00047/95f4a94596-1777272274/ahn-2025-cnv-129-1-400x.jpg",
-      "local": "data/images/AHN-00047.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00047/b2e6b56a35-1777272274/ahn-2025-cnv-129-1.jpg",
+      "thumb": "/artworks/00047.jpg",
+      "local": "data/images/AHN-00047.jpg",
+      "status": "display"
     }
   },
   {
@@ -1260,9 +1276,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00048/f5f529285d-1777272402/ahn-2025-cnv-130.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00048/f5f529285d-1777272402/ahn-2025-cnv-130-400x.jpg",
-      "local": "data/images/AHN-00048.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00048/9f67ea36ba-1777272402/ahn-2025-cnv-130.jpg",
+      "thumb": "/artworks/00048.jpg",
+      "local": "data/images/AHN-00048.jpg",
+      "status": "display"
     }
   },
   {
@@ -1270,7 +1287,7 @@
     "year": 2025,
     "month": 3,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "안",
     "yearMonth": "2025.03",
     "size": {
@@ -1287,9 +1304,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00049/8a29d3c5f3-1777272482/ahn-2025-cnv-132.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00049/8a29d3c5f3-1777272482/ahn-2025-cnv-132-400x.jpg",
-      "local": "data/images/AHN-00049.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00049/154da0bb58-1777272482/ahn-2025-cnv-132.jpg",
+      "thumb": "/artworks/00049.jpg",
+      "local": "data/images/AHN-00049.jpg",
+      "status": "display"
     }
   },
   {
@@ -1297,7 +1315,7 @@
     "year": 2025,
     "month": 3,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "김",
     "yearMonth": "2025.03",
     "size": {
@@ -1314,9 +1332,10 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00050/ca7c71f0aa-1777272518/ahn-2025-cnv-133.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00050/ca7c71f0aa-1777272518/ahn-2025-cnv-133-400x.jpg",
-      "local": "data/images/AHN-00050.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00050/09d42bff46-1777272518/ahn-2025-cnv-133.jpg",
+      "thumb": "/artworks/00050.jpg",
+      "local": "data/images/AHN-00050.jpg",
+      "status": "display"
     }
   },
   {
@@ -1324,7 +1343,7 @@
     "year": 2025,
     "month": 3,
     "type": "PNT",
-    "series": "NNN",
+    "series": "MJD",
     "title": "안",
     "yearMonth": "2025.03",
     "size": {
@@ -1341,9 +1360,2706 @@
     "video": null,
     "collection": "날개 작업실 (비공개)",
     "image": {
-      "original": "https://vvi.kr/assa/media/pages/works/00051/f1f52d33b6-1777272588/ahn-2025-cnv-134.jpg",
-      "thumb": "https://vvi.kr/assa/media/pages/works/00051/f1f52d33b6-1777272588/ahn-2025-cnv-134-400x.jpg",
-      "local": "data/images/AHN-00051.jpg"
+      "original": "https://vvi.kr/assa/media/pages/works/00051/a141efab1f-1777272588/ahn-2025-cnv-134.jpg",
+      "thumb": "/artworks/00051.jpg",
+      "local": "data/images/AHN-00051.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00052",
+    "year": 2024,
+    "month": 4,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.04",
+    "size": {
+      "widthCm": 72.7,
+      "heightCm": 72.7,
+      "canvas": "20S",
+      "raw": "72.7 × 72.7 cm (20S)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": "부산 OKNP 홀려라 개인전 출품",
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00052/f28f3ab66f-1785128322/ahn-2024-cnv-012.jpg",
+      "thumb": "/artworks/00052.jpg",
+      "local": "data/images/AHN-00052.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00053",
+    "year": 2024,
+    "month": 4,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.04",
+    "size": {
+      "widthCm": 60.6,
+      "heightCm": 60.6,
+      "canvas": "12S",
+      "raw": "60.6 × 60.6 cm (12S)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "부산 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "부산 OKNP (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00053/f04bf950b3-1785128758/ahn-2024-cnv-013.jpg",
+      "thumb": "/artworks/00053.jpg",
+      "local": "data/images/AHN-00053.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00054",
+    "year": 2024,
+    "month": 4,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.04",
+    "size": {
+      "widthCm": 60.6,
+      "heightCm": 60.6,
+      "canvas": "12S",
+      "raw": "60.6 × 60.6 cm (12S)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "부산 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00054/b454cc22da-1785128664/ahn-2024-cnv-014.jpg",
+      "thumb": "/artworks/00054.jpg",
+      "local": "data/images/AHN-00054.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00055",
+    "year": 2024,
+    "month": 3,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.03",
+    "size": {
+      "widthCm": 112.1,
+      "heightCm": 145.5,
+      "canvas": "80F",
+      "raw": "112.1 × 145.5 cm (80F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00055/56972b4a9c-1785128941/ahn-2024-cnv-015.jpg",
+      "thumb": "/artworks/00055.jpg",
+      "local": "data/images/AHN-00055.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00056",
+    "year": 2024,
+    "month": 3,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.03",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00056/4600e8b5bc-1785129119/ahn-2024-cnv-016.jpg",
+      "thumb": "/artworks/00056.jpg",
+      "local": "data/images/AHN-00056.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00057",
+    "year": 2024,
+    "month": 4,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.04",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "부산 OKNP 보관 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00057/57af91442f-1785129295/ahn-2024-cnv-017.jpg",
+      "thumb": "/artworks/00057.jpg",
+      "local": "data/images/AHN-00057.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00058",
+    "year": 2024,
+    "month": 4,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.04",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "부산 OKNP 보관 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00058/af194b375c-1785129632/ahn-2024-cnv-018.jpg",
+      "thumb": "/artworks/00058.jpg",
+      "local": "data/images/AHN-00058.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00059",
+    "year": 2024,
+    "month": 4,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.04",
+    "size": {
+      "widthCm": 60.6,
+      "heightCm": 72.7,
+      "canvas": "20F",
+      "raw": "60.6 × 72.7 cm (20F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00059/cd6e22b78b-1785129783/ahn-2024-cnv-023.jpg",
+      "thumb": "/artworks/00059.jpg",
+      "local": "data/images/AHN-00059.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00060",
+    "year": 2024,
+    "month": 3,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.03",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "OKNP 수장고 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00060/4aa767150c-1785129978/ahn-2024-cnv-046.jpg",
+      "thumb": "/artworks/00060.jpg",
+      "local": "data/images/AHN-00060.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00061",
+    "year": 2024,
+    "month": 8,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.08",
+    "size": {
+      "widthCm": 130.3,
+      "heightCm": 193.9,
+      "canvas": "120F",
+      "raw": "130.3 × 193.9 cm (120F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00061/612e8333d3-1785130488/ahn-2024-cnv-055.jpg",
+      "thumb": "/artworks/00061.jpg",
+      "local": "data/images/AHN-00061.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00062",
+    "year": 2024,
+    "month": 8,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.08",
+    "size": {
+      "widthCm": 130.3,
+      "heightCm": 193.9,
+      "canvas": "120F",
+      "raw": "130.3 × 193.9 cm (120F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00062/31916a84f2-1785130669/ahn-2024-cnv-056.jpg",
+      "thumb": "/artworks/00062.jpg",
+      "local": "data/images/AHN-00062.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00063",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 65.2,
+      "heightCm": 91,
+      "canvas": "30P",
+      "raw": "65.2 × 91 cm (30P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00063/68af4f4d84-1785130879/ahn-2024-cnv-057.jpg",
+      "thumb": "/artworks/00063.jpg",
+      "local": "data/images/AHN-00063.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00064",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 65.2,
+      "heightCm": 91,
+      "canvas": "30P",
+      "raw": "65.2 × 91 cm (30P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00064/11790bf44c-1785131072/ahn-2024-cnv-058.jpg",
+      "thumb": "/artworks/00064.jpg",
+      "local": "data/images/AHN-00064.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00065",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "알파에서 히읗까지",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00065/fbbb7cff55-1785131270/ahn-2024-cnv-059.jpg",
+      "thumb": "/artworks/00065.jpg",
+      "local": "data/images/AHN-00065.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00066",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "알파에서 히읗까지",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 72.7,
+      "heightCm": 91,
+      "canvas": "30F",
+      "raw": "72.7 × 91 cm (30F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "부산 OKNP 보관 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00066/e0597d4c98-1785131704/ahn-2024-cnv-060.jpg",
+      "thumb": "/artworks/00066.jpg",
+      "local": "data/images/AHN-00066.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00067",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "알파에서 히읗까지",
+    "yearMonth": "2024.07",
+    "size": null,
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 OKNP 홀려라 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "부산 OKNP 보관 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00067/a056f999aa-1785132083/ahn-2024-cnv-061.jpg",
+      "thumb": "/artworks/00067.jpg",
+      "local": "data/images/AHN-00067.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00068",
+    "year": 2024,
+    "month": 1,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.01",
+    "size": {
+      "widthCm": 60.6,
+      "heightCm": 91,
+      "canvas": "30M",
+      "raw": "60.6 × 91 cm (30M)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00068/b83ec2f422-1785720788/ahn-2024-cnv-087.jpg",
+      "thumb": "/artworks/00068.jpg",
+      "local": "data/images/AHN-00068.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00069",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 부산 OKNP 개인전 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00069/58e1638ab7-1785720921/ahn-2024-cnv-062-1.jpg",
+      "thumb": "/artworks/00069.jpg",
+      "local": "data/images/AHN-00069.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00070",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "알파에서 히읗까지",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 65.2,
+      "heightCm": 91,
+      "canvas": "30P",
+      "raw": "65.2 × 91 cm (30P)"
+    },
+    "material": "캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00070/87a87de04e-1785721054/ahn-2024-cnv-063.jpg",
+      "thumb": "/artworks/00070.jpg",
+      "local": "data/images/AHN-00070.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00071",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "알파에서 히읗까지",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 72.7,
+      "heightCm": 91,
+      "canvas": "30F",
+      "raw": "72.7 × 91 cm (30F)"
+    },
+    "material": "캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00071/7829feb6cf-1785721102/ahn-2024-cnv-064.jpg",
+      "thumb": "/artworks/00071.jpg",
+      "local": "data/images/AHN-00071.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00072",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "알파에서 히읗까지",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 72.7,
+      "heightCm": 91,
+      "canvas": "30F",
+      "raw": "72.7 × 91 cm (30F)"
+    },
+    "material": "캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00072/d42be55f40-1785721209/ahn-2024-cnv-065.jpg",
+      "thumb": "/artworks/00072.jpg",
+      "local": "data/images/AHN-00072.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00073",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "알파에서 히읗까지",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 72.7,
+      "heightCm": 91,
+      "canvas": "30F",
+      "raw": "72.7 × 91 cm (30F)"
+    },
+    "material": "캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00073/9f4d570c19-1785721295/ahn-2024-cnv-066.jpg",
+      "thumb": "/artworks/00073.jpg",
+      "local": "data/images/AHN-00073.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00074",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 130.3,
+      "heightCm": 193.9,
+      "canvas": "120F",
+      "raw": "130.3 × 193.9 cm (120F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": "2024 KIAF 출품",
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00074/1c232c4220-1785721479/ahn-2024-cnv-067.jpg",
+      "thumb": "/artworks/00074.jpg",
+      "local": "data/images/AHN-00074.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00075",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 130.3,
+      "heightCm": 193.9,
+      "canvas": "120F",
+      "raw": "130.3 × 193.9 cm (120F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 KIAF 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00075/ba825ceebf-1785721584/ahn-2024-cnv-068.jpg",
+      "thumb": "/artworks/00075.jpg",
+      "local": "data/images/AHN-00075.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00076",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "2024 KIAF 출품",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00076/a8d8a39a71-1785721698/ahn-2024-cnv-070.jpg",
+      "thumb": "/artworks/00076.jpg",
+      "local": "data/images/AHN-00076.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00077",
+    "year": 2024,
+    "month": 8,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.08",
+    "size": {
+      "widthCm": 145.5,
+      "heightCm": 145.5,
+      "canvas": "80S",
+      "raw": "145.5 × 145.5 cm (80S)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00077/7a3b65d3b1-1785721805/ahn-2024-cnv-071.jpg",
+      "thumb": "/artworks/00077.jpg",
+      "local": "data/images/AHN-00077.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00078",
+    "year": 2024,
+    "month": 8,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.08",
+    "size": {
+      "widthCm": 145.5,
+      "heightCm": 145.5,
+      "canvas": "80S",
+      "raw": "145.5 × 145.5 cm (80S)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00078/42b8eccc3e-1785721851/ahn-2024-cnv-071.jpg",
+      "thumb": "/artworks/00078.jpg",
+      "local": "data/images/AHN-00078.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00079",
+    "year": 2024,
+    "month": 8,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.08",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "OKNP 수장고 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00079/8543c682e3-1785721974/ahn-2024-cnv-073.jpg",
+      "thumb": "/artworks/00079.jpg",
+      "local": "data/images/AHN-00079.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00080",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "OKNP 수장고 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00080/470d5d68a0-1785722294/ahn-2024-cnv-074.jpg",
+      "thumb": "/artworks/00080.jpg",
+      "local": "data/images/AHN-00080.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00081",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "OKNP 수장고 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00081/cafc2529ef-1785722219/ahn-2024-cnv-075.jpg",
+      "thumb": "/artworks/00081.jpg",
+      "local": "data/images/AHN-00081.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00082",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 130.3,
+      "heightCm": 162.2,
+      "canvas": "100F",
+      "raw": "130.3 × 162.2 cm (100F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00082/a59f4b2679-1785722373/ahn-2024-cnv-076.jpg",
+      "thumb": "/artworks/00082.jpg",
+      "local": "data/images/AHN-00082.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00083",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "어제 오늘 하제 그리고",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "OKNP 수장고 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00083/7136f4ebce-1785722548/ahn-2024-cnv-077.jpg",
+      "thumb": "/artworks/00083.jpg",
+      "local": "data/images/AHN-00083.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00084",
+    "year": 2024,
+    "month": 11,
+    "type": "DRW",
+    "series": "MJD",
+    "title": "어제 오늘 하제 그리고",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 212,
+      "heightCm": 150,
+      "canvas": null,
+      "raw": "× 212 × 150 cm"
+    },
+    "material": "종이에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00084/da8ef7005c-1785722779/ahn-2024-drw-001.jpg",
+      "thumb": "/artworks/00084.jpg",
+      "local": "data/images/AHN-00084.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00085",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 91,
+      "canvas": "30S",
+      "raw": "91 × 91 cm (30S)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00085/08bf49f92e-1785722960/ahn-2024-cnv-078.jpg",
+      "thumb": "/artworks/00085.jpg",
+      "local": "data/images/AHN-00085.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00086",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": null,
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00086/c87fae37ba-1785723003/ahn-2024-cnv-079.jpg",
+      "thumb": "/artworks/00086.jpg",
+      "local": "data/images/AHN-00086.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00087",
+    "year": 2024,
+    "month": 7,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.07",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00087/b446ae91ca-1785723136/ahn-2024-cnv-080.jpg",
+      "thumb": "/artworks/00087.jpg",
+      "local": "data/images/AHN-00087.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00088",
+    "year": 2024,
+    "month": 6,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.06",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00088/0e23cb2413-1785723230/ahn-2024-cnv-082.jpg",
+      "thumb": "/artworks/00088.jpg",
+      "local": "data/images/AHN-00088.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00089",
+    "year": 2024,
+    "month": 6,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.06",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00089/521c98104f-1785723302/ahn-2024-cnv-081.jpg",
+      "thumb": "/artworks/00089.jpg",
+      "local": "data/images/AHN-00089.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00090",
+    "year": 2024,
+    "month": 6,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.06",
+    "size": {
+      "widthCm": 130.3,
+      "heightCm": 162.2,
+      "canvas": "100F",
+      "raw": "130.3 × 162.2 cm (100F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00090/7076a7167d-1785723404/ahn-2024-cnv-083.jpg",
+      "thumb": "/artworks/00090.jpg",
+      "local": "data/images/AHN-00090.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00091",
+    "year": 2024,
+    "month": 8,
+    "type": "DRW",
+    "series": "HPB",
+    "title": "한글매화",
+    "yearMonth": "2024.08",
+    "size": {
+      "widthCm": 181.8,
+      "heightCm": 227.3,
+      "canvas": "150F",
+      "raw": "181.8 × 227.3 cm (150F)"
+    },
+    "material": "캔버스에 흑연",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00091/36c95d8dc5-1785723587/ahn-2024-cnv-084.jpg",
+      "thumb": "/artworks/00091.jpg",
+      "local": "data/images/AHN-00091.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00092",
+    "year": 2024,
+    "month": 9,
+    "type": "PNT",
+    "series": "HPB",
+    "title": "한글매화",
+    "yearMonth": "2024.09",
+    "size": {
+      "widthCm": 181.8,
+      "heightCm": 227.3,
+      "canvas": "150F",
+      "raw": "181.8 × 227.3 cm (150F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00092/48d3ece3e4-1785724003/ahn-2024-cnv-086.jpg",
+      "thumb": "/artworks/00092.jpg",
+      "local": "data/images/AHN-00092.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00093",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00093/bc58a2470f-1785724164/ahn-2024-cnv-088.jpg",
+      "thumb": "/artworks/00093.jpg",
+      "local": "data/images/AHN-00093.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00094",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "날개초상",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 65.2,
+      "heightCm": 91,
+      "canvas": "30P",
+      "raw": "65.2 × 91 cm (30P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00094/01404197e0-1785724295/ahn-2024-cnv-089.jpg",
+      "thumb": "/artworks/00094.jpg",
+      "local": "data/images/AHN-00094.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00095",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "날개초상",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 80.3,
+      "heightCm": 116.7,
+      "canvas": "50P",
+      "raw": "80.3 × 116.7 cm (50P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": "안그라픽스에 기증",
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "안그라픽스 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00095/3adbb18ed2-1785724368/ahn-2024-cnv-090.jpg",
+      "thumb": "/artworks/00095.jpg",
+      "local": "data/images/AHN-00095.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00096",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 65.2,
+      "heightCm": 91,
+      "canvas": "30P",
+      "raw": "65.2 × 91 cm (30P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00096/aea4236511-1785728052/ahn-2024-cnv-091.jpg",
+      "thumb": "/artworks/00096.jpg",
+      "local": "data/images/AHN-00096.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00097",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 80.3,
+      "heightCm": 116.7,
+      "canvas": "50P",
+      "raw": "80.3 × 116.7 cm (50P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00097/369f8b88cb-1785728295/ahn-2024-cnv-092.jpg",
+      "thumb": "/artworks/00097.jpg",
+      "local": "data/images/AHN-00097.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00098",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "HKT",
+    "title": "한글도깨비",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 97,
+      "heightCm": 145.5,
+      "canvas": "80P",
+      "raw": "97 × 145.5 cm (80P)"
+    },
+    "material": "UV 인쇄된 캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00098/874595925d-1785728564/ahn-2024-cnv-094.jpg",
+      "thumb": "/artworks/00098.jpg",
+      "local": "data/images/AHN-00098.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00099",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "HKT",
+    "title": "한글도깨비",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 97,
+      "heightCm": 145.5,
+      "canvas": "80P",
+      "raw": "97 × 145.5 cm (80P)"
+    },
+    "material": "UV 인쇄된 캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00099/e15d21194e-1785728676/ahn-2024-cnv-096.jpg",
+      "thumb": "/artworks/00099.jpg",
+      "local": "data/images/AHN-00099.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00100",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "HKT",
+    "title": "한글도깨비",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 97,
+      "heightCm": 145.5,
+      "canvas": "80P",
+      "raw": "97 × 145.5 cm (80P)"
+    },
+    "material": "UV 인쇄된 캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00100/481deef1a0-1785728796/ahn-2024-cnv-097.jpg",
+      "thumb": "/artworks/00100.jpg",
+      "local": "data/images/AHN-00100.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00101",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 112.1,
+      "heightCm": 145.5,
+      "canvas": "80F",
+      "raw": "112.1 × 145.5 cm (80F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00101/8a6ef48491-1785729060/ahn-2024-cnv-098.jpg",
+      "thumb": "/artworks/00101.jpg",
+      "local": "data/images/AHN-00101.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00102",
+    "year": null,
+    "month": null,
+    "type": null,
+    "series": null,
+    "title": "홀려라",
+    "yearMonth": null,
+    "size": null,
+    "material": null,
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00102/a73fdac2f8-1785729153/ahn-2024-cnv-100.jpg",
+      "thumb": "/artworks/00102.jpg",
+      "local": "data/images/AHN-00102.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00103",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 72.7,
+      "heightCm": 91,
+      "canvas": "30F",
+      "raw": "72.7 × 91 cm (30F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00103/af523e6e83-1785729539/ahn-2024-cnv-101.jpg",
+      "thumb": "/artworks/00103.jpg",
+      "local": "data/images/AHN-00103.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00104",
+    "year": 2024,
+    "month": 11,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.11",
+    "size": {
+      "widthCm": 60.6,
+      "heightCm": 72.7,
+      "canvas": "20F",
+      "raw": "60.6 × 72.7 cm (20F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00104/1e2cd1f168-1785729636/ahn-2024-cnv-102.jpg",
+      "thumb": "/artworks/00104.jpg",
+      "local": "data/images/AHN-00104.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00105",
+    "year": 2024,
+    "month": 12,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.12",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00105/16fe8d1da1-1785729791/ahn-2024-cnv-103.jpg",
+      "thumb": "/artworks/00105.jpg",
+      "local": "data/images/AHN-00105.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00106",
+    "year": 2024,
+    "month": 12,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.12",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00106/98b397005b-1785729882/ahn-2024-cnv-104.jpg",
+      "thumb": "/artworks/00106.jpg",
+      "local": "data/images/AHN-00106.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00107",
+    "year": 2024,
+    "month": 12,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.12",
+    "size": {
+      "widthCm": 97,
+      "heightCm": 145.5,
+      "canvas": "80P",
+      "raw": "97 × 145.5 cm (80P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00107/9f87bd5a72-1785729988/ahn-2024-cnv-105.jpg",
+      "thumb": "/artworks/00107.jpg",
+      "local": "data/images/AHN-00107.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00108",
+    "year": 2024,
+    "month": 12,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.12",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00108/fd4398867b-1785730082/ahn-2024-cnv-106.jpg",
+      "thumb": "/artworks/00108.jpg",
+      "local": "data/images/AHN-00108.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00109",
+    "year": 2024,
+    "month": 12,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.12",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 259.1,
+      "canvas": "200F",
+      "raw": "193.9 × 259.1 cm (200F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00109/55e087588b-1785730201/ahn-2024-cnv-107.jpg",
+      "thumb": "/artworks/00109.jpg",
+      "local": "data/images/AHN-00109.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00110",
+    "year": 2024,
+    "month": 12,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "알파에서 히읗까지",
+    "yearMonth": "2024.12",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00110/6197e60081-1785730319/ahn-2024-cnv-108.jpg",
+      "thumb": "/artworks/00110.jpg",
+      "local": "data/images/AHN-00110.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00111",
+    "year": 2024,
+    "month": 12,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "알파에서 히읗까지",
+    "yearMonth": "2024.12",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00111/8d00fc7af4-1785730374/ahn-2024-cnv-109.jpg",
+      "thumb": "/artworks/00111.jpg",
+      "local": "data/images/AHN-00111.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00112",
+    "year": 2024,
+    "month": 12,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2024.12",
+    "size": {
+      "widthCm": 97,
+      "heightCm": 145.5,
+      "canvas": "80P",
+      "raw": "97 × 145.5 cm (80P)"
+    },
+    "material": "UV 인쇄된 캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00112/2d4e8f6f93-1785730480/ahn-2024-cnv-110.jpg",
+      "thumb": "/artworks/00112.jpg",
+      "local": "data/images/AHN-00112.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00113",
+    "year": 2024,
+    "month": 12,
+    "type": "PNT",
+    "series": "HKT",
+    "title": "한글도깨비",
+    "yearMonth": "2024.12",
+    "size": {
+      "widthCm": 97,
+      "heightCm": 145.5,
+      "canvas": "80P",
+      "raw": "97 × 145.5 cm (80P)"
+    },
+    "material": "UV 인쇄된 캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00113/a91b0a81bb-1785730624/ahn-2024-cnv-111.jpg",
+      "thumb": "/artworks/00113.jpg",
+      "local": "data/images/AHN-00113.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00114",
+    "year": 2025,
+    "month": 11,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "百忍",
+    "yearMonth": "2025.11",
+    "size": {
+      "widthCm": 65.2,
+      "heightCm": 91,
+      "canvas": "30P",
+      "raw": "65.2 × 91 cm (30P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00114/ebffd1199e-1785730877/ahn-2025-cnv-112.jpg",
+      "thumb": "/artworks/00114.jpg",
+      "local": "data/images/AHN-00114.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00115",
+    "year": 2025,
+    "month": 1,
+    "type": "PNT",
+    "series": "HKT",
+    "title": "한글도깨비",
+    "yearMonth": "2025.01",
+    "size": {
+      "widthCm": 97,
+      "heightCm": 145.5,
+      "canvas": "80P",
+      "raw": "97 × 145.5 cm (80P)"
+    },
+    "material": "UV 인쇄된 캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00115/aa428075bc-1785731082/ahn-2025-cnv-113.jpg",
+      "thumb": "/artworks/00115.jpg",
+      "local": "data/images/AHN-00115.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00116",
+    "year": 2025,
+    "month": 1,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2025.01",
+    "size": {
+      "widthCm": 130.3,
+      "heightCm": 162.2,
+      "canvas": "100F",
+      "raw": "130.3 × 162.2 cm (100F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "작품 대여 (건축 사무소) (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00116/796e2154f7-1785731186/ahn-2025-cnv-116.jpg",
+      "thumb": "/artworks/00116.jpg",
+      "local": "data/images/AHN-00116.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00117",
+    "year": 2025,
+    "month": 1,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2025.01",
+    "size": {
+      "widthCm": 60.6,
+      "heightCm": 72.7,
+      "canvas": "20F",
+      "raw": "60.6 × 72.7 cm (20F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00117/6919989331-1785731270/ahn-2025-cnv-117.jpg",
+      "thumb": "/artworks/00117.jpg",
+      "local": "data/images/AHN-00117.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00118",
+    "year": 2025,
+    "month": 4,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "삼차각설계도",
+    "yearMonth": "2025.04",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 193.9,
+      "canvas": "120S",
+      "raw": "193.9 × 193.9 cm (120S)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00118/c7da4c3288-1785731433/ahn-2025-cnv-119-1.jpg",
+      "thumb": "/artworks/00118.jpg",
+      "local": "data/images/AHN-00118.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00119",
+    "year": 2025,
+    "month": 4,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "삼차각설계도",
+    "yearMonth": "2025.04",
+    "size": {
+      "widthCm": 193.9,
+      "heightCm": 193.9,
+      "canvas": "120S",
+      "raw": "193.9 × 193.9 cm (120S)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00119/8dfd2990e7-1785731522/ahn-2025-cnv-120.jpg",
+      "thumb": "/artworks/00119.jpg",
+      "local": "data/images/AHN-00119.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00120",
+    "year": 2025,
+    "month": 1,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "알파에서 히읗까지",
+    "yearMonth": "2025.01",
+    "size": {
+      "widthCm": 162.1,
+      "heightCm": 259.1,
+      "canvas": "200M",
+      "raw": "162.1 × 259.1 cm (200M)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "OKNP 수장고 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00120/705ac31a09-1785731603/ahn-2025-cnv-121.jpg",
+      "thumb": "/artworks/00120.jpg",
+      "local": "data/images/AHN-00120.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00121",
+    "year": 2025,
+    "month": 2,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2025.02",
+    "size": {
+      "widthCm": 181.8,
+      "heightCm": 259.1,
+      "canvas": "200P",
+      "raw": "181.8 × 259.1 cm (200P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "OKNP 수장고 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00121/b758bc91ea-1785731739/ahn-2025-cnv-123.jpg",
+      "thumb": "/artworks/00121.jpg",
+      "local": "data/images/AHN-00121.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00122",
+    "year": 2025,
+    "month": 2,
+    "type": "PNT",
+    "series": "HLR",
+    "title": "홀려라",
+    "yearMonth": "2025.02",
+    "size": {
+      "widthCm": 181.8,
+      "heightCm": 259.1,
+      "canvas": "200P",
+      "raw": "181.8 × 259.1 cm (200P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "OKNP 수장고 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00122/d251991794-1785731854/ahn-2025-cnv-124.jpg",
+      "thumb": "/artworks/00122.jpg",
+      "local": "data/images/AHN-00122.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00123",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "NNN",
+    "title": "날개 얼굴",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 45.5,
+      "heightCm": 53,
+      "canvas": "10F",
+      "raw": "45.5 × 53 cm (10F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00123/35f8c8bfe0-1785731994/ahn-2025-cnv-125.jpg",
+      "thumb": "/artworks/00123.jpg",
+      "local": "data/images/AHN-00123.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00124",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "NNN",
+    "title": "이상 얼굴",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 45.5,
+      "heightCm": 53,
+      "canvas": "10F",
+      "raw": "45.5 × 53 cm (10F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00124/7e4765c8c9-1785732042/ahn-2025-cnv-126.jpg",
+      "thumb": "/artworks/00124.jpg",
+      "local": "data/images/AHN-00124.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00125",
+    "year": 2025,
+    "month": 2,
+    "type": "PNT",
+    "series": "NNN",
+    "title": "날개 얼굴",
+    "yearMonth": "2025.02",
+    "size": {
+      "widthCm": 45.5,
+      "heightCm": 53,
+      "canvas": "10F",
+      "raw": "45.5 × 53 cm (10F)"
+    },
+    "material": "캔버스에 아크릴물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00125/c008927cc3-1785732154/ahn-2025-cnv-127.jpg",
+      "thumb": "/artworks/00125.jpg",
+      "local": "data/images/AHN-00125.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00126",
+    "year": 2025,
+    "month": 2,
+    "type": "PNT",
+    "series": "NNN",
+    "title": "이상 얼굴",
+    "yearMonth": "2025.02",
+    "size": {
+      "widthCm": 45.5,
+      "heightCm": 53,
+      "canvas": "10F",
+      "raw": "45.5 × 53 cm (10F)"
+    },
+    "material": "캔버스에 아크릴물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00126/c93eeef10a-1785732234/ahn-2025-cnv-128.jpg",
+      "thumb": "/artworks/00126.jpg",
+      "local": "data/images/AHN-00126.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00127",
+    "year": 2025,
+    "month": 2,
+    "type": "PNT",
+    "series": "NNN",
+    "title": "날개",
+    "yearMonth": "2025.02",
+    "size": {
+      "widthCm": 45.5,
+      "heightCm": 53,
+      "canvas": "10F",
+      "raw": "45.5 × 53 cm (10F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00127/3248cbf3c5-1785732325/ahn-2025-cnv-129-2.jpg",
+      "thumb": "/artworks/00127.jpg",
+      "local": "data/images/AHN-00127.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00128",
+    "year": 2025,
+    "month": 2,
+    "type": "PNT",
+    "series": "NNN",
+    "title": "이상",
+    "yearMonth": "2025.02",
+    "size": {
+      "widthCm": 45.5,
+      "heightCm": 53,
+      "canvas": "10F",
+      "raw": "45.5 × 53 cm (10F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00128/509d9c0dca-1785732368/ahn-2025-cnv-130-1.jpg",
+      "thumb": "/artworks/00128.jpg",
+      "local": "data/images/AHN-00128.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00129",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "자모",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 45.5,
+      "heightCm": 53,
+      "canvas": "10F",
+      "raw": "45.5 × 53 cm (10F)"
+    },
+    "material": "캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00129/460b5c065f-1785732427/ahn-2025-cnv-131-1.jpg",
+      "thumb": "/artworks/00129.jpg",
+      "local": "data/images/AHN-00129.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00130",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "이",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 80.3,
+      "heightCm": 116.7,
+      "canvas": "50P",
+      "raw": "80.3 × 116.7 cm (50P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00130/3f27cc370c-1785732525/ahn-2025-cnv-135.jpg",
+      "thumb": "/artworks/00130.jpg",
+      "local": "data/images/AHN-00130.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00131",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "NNN",
+    "title": "안상수",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 111,
+      "heightCm": 230,
+      "canvas": null,
+      "raw": "111 × 230 cm"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00131/0912eb1c19-1785732609/ahn-2025-cnv-136.jpg",
+      "thumb": "/artworks/00131.jpg",
+      "local": "data/images/AHN-00131.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00132",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "NNN",
+    "title": "이상",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 112.1,
+      "heightCm": 162.2,
+      "canvas": "100P",
+      "raw": "112.1 × 162.2 cm (100P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00132/d451730653-1785732681/ahn-2025-cnv-137.jpg",
+      "thumb": "/artworks/00132.jpg",
+      "local": "data/images/AHN-00132.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00133",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "HKT",
+    "title": "한글도깨비",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 97,
+      "heightCm": 145.5,
+      "canvas": "80P",
+      "raw": "97 × 145.5 cm (80P)"
+    },
+    "material": "UV 인쇄된 캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00133/1bb516e143-1785732747/ahn-2025-cnv-138.jpg",
+      "thumb": "/artworks/00133.jpg",
+      "local": "data/images/AHN-00133.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00134",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "물맑을담",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 97,
+      "heightCm": 145.5,
+      "canvas": "80P",
+      "raw": "97 × 145.5 cm (80P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00134/a11df55ea3-1785732829/ahn-2025-cnv-139.jpg",
+      "thumb": "/artworks/00134.jpg",
+      "local": "data/images/AHN-00134.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00135",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "물맑을담",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 97,
+      "heightCm": 145.5,
+      "canvas": "80P",
+      "raw": "97 × 145.5 cm (80P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00135/8296d41487-1785732920/ahn-2025-cnv-140.jpg",
+      "thumb": "/artworks/00135.jpg",
+      "local": "data/images/AHN-00135.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00136",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "HPB",
+    "title": "한글매화",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00136/7c4c1222e9-1785733009/ahn-2025-cnv-143.jpg",
+      "thumb": "/artworks/00136.jpg",
+      "local": "data/images/AHN-00136.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00137",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "HPB",
+    "title": "한글매화",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00137/b19e3dabab-1785733079/ahn-2025-cnv-142.jpg",
+      "thumb": "/artworks/00137.jpg",
+      "local": "data/images/AHN-00137.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00138",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "HPB",
+    "title": "한글매화",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 91,
+      "heightCm": 116.7,
+      "canvas": "50F",
+      "raw": "91 × 116.7 cm (50F)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00138/ff1f4044cb-1785733138/ahn-2025-cnv-141.jpg",
+      "thumb": "/artworks/00138.jpg",
+      "local": "data/images/AHN-00138.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00139",
+    "year": 2025,
+    "month": 4,
+    "type": "PNT",
+    "series": "NNN",
+    "title": "이상안상수",
+    "yearMonth": "2025.04",
+    "size": {
+      "widthCm": 56.5,
+      "heightCm": 120,
+      "canvas": null,
+      "raw": "56.5 × 120 cm"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00139/abb2b4f39b-1785733216/ahn-2025-cnv-144.jpg",
+      "thumb": "/artworks/00139.jpg",
+      "local": "data/images/AHN-00139.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00140",
+    "year": 2025,
+    "month": 3,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "문자도",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 181.8,
+      "heightCm": 259.1,
+      "canvas": "200P",
+      "raw": "181.8 × 259.1 cm (200P)"
+    },
+    "material": "캔버스에 흑연, 본드, 바인더, 수성분산제, 탈크",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00140/df64f30594-1785733575/ahn-2025-cnv-145.jpg",
+      "thumb": "/artworks/00140.jpg",
+      "local": "data/images/AHN-00140.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00141",
+    "year": 2025,
+    "month": 4,
+    "type": "PNT",
+    "series": "MJD",
+    "title": "문자도",
+    "yearMonth": "2025.04",
+    "size": {
+      "widthCm": 53,
+      "heightCm": 72.7,
+      "canvas": "20P",
+      "raw": "53 × 72.7 cm (20P)"
+    },
+    "material": "캔버스에 아크릴 물감",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00141/d4a21227a6-1785733683/ahn-2025-cnv-146.jpg",
+      "thumb": "/artworks/00141.jpg",
+      "local": "data/images/AHN-00141.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00142",
+    "year": 2025,
+    "month": 4,
+    "type": "PHT",
+    "series": "NNN",
+    "title": "이상에의 유쾌한 최경례",
+    "yearMonth": "2025.04",
+    "size": {
+      "widthCm": 140,
+      "heightCm": 200,
+      "canvas": null,
+      "raw": "140 × 200 cm"
+    },
+    "material": null,
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00142/3fe15e9250-1785733885/ahn-2025-pht-002.jpg",
+      "thumb": "/artworks/00142.jpg",
+      "local": "data/images/AHN-00142.jpg",
+      "status": "thumbnail"
+    }
+  },
+  {
+    "id": "AHN-00143",
+    "year": 2025,
+    "month": 3,
+    "type": "PRT",
+    "series": "HLR",
+    "title": "홀려라, 홀리로다.",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 70,
+      "heightCm": 100,
+      "canvas": null,
+      "raw": "70 × 100 cm"
+    },
+    "material": "2도 실크 스크린",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00143/4b6e1b714a-1785734039/ahn-2025-prt-007.jpg",
+      "thumb": "/artworks/00143.jpg",
+      "local": "data/images/AHN-00143.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00144",
+    "year": 2025,
+    "month": 3,
+    "type": "PRT",
+    "series": "NNN",
+    "title": "빛보다 빠르게 미래로 달아나라",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 70,
+      "heightCm": 100,
+      "canvas": null,
+      "raw": "70 × 100 cm"
+    },
+    "material": "2도 실크 스크린",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00144/bfeaf96906-1785734154/ahn-2025-prt-008.jpg",
+      "thumb": "/artworks/00144.jpg",
+      "local": "data/images/AHN-00144.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00145",
+    "year": 2025,
+    "month": 3,
+    "type": "PRT",
+    "series": "NNN",
+    "title": "신발을 떨어뜨리고 도망간 천사",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 70,
+      "heightCm": 100,
+      "canvas": null,
+      "raw": "70 × 100 cm"
+    },
+    "material": "2도 실크 스크린",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00145/3838e40af7-1785734281/ahn-2025-prt-010.jpg",
+      "thumb": "/artworks/00145.jpg",
+      "local": "data/images/AHN-00145.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00146",
+    "year": 2025,
+    "month": 3,
+    "type": "PRT",
+    "series": "NNN",
+    "title": "∇ 은 나의, AMOUREUSE 이다",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 70,
+      "heightCm": 100,
+      "canvas": null,
+      "raw": "70 × 100 cm"
+    },
+    "material": "2도 실크스크린",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": "https://vvi.kr/assa/media/pages/works/00146/77274a2354-1785734417/ahn-2025-prt-011.jpg",
+      "thumb": "/artworks/00146.jpg",
+      "local": "data/images/AHN-00146.jpg",
+      "status": "display"
+    }
+  },
+  {
+    "id": "AHN-00147",
+    "year": 2025,
+    "month": 3,
+    "type": "PRT",
+    "series": "NNN",
+    "title": "홀려라,홀리리로다",
+    "yearMonth": "2025.03",
+    "size": {
+      "widthCm": 70,
+      "heightCm": 100,
+      "canvas": null,
+      "raw": "70 × 100 cm"
+    },
+    "material": "2도 실크스크린",
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": "날개집 (비공개)",
+    "image": {
+      "original": null,
+      "thumb": null,
+      "local": "data/images/AHN-00147.jpg",
+      "status": "missing"
+    }
+  },
+  {
+    "id": "AHN-00148",
+    "year": null,
+    "month": null,
+    "type": null,
+    "series": null,
+    "title": "흙.속에는.봄의.식자가.있다.",
+    "yearMonth": null,
+    "size": null,
+    "material": null,
+    "installNote": null,
+    "history": null,
+    "otherShows": null,
+    "memo": null,
+    "video": null,
+    "collection": null,
+    "image": {
+      "original": null,
+      "thumb": null,
+      "local": "data/images/AHN-00148.jpg",
+      "status": "missing"
     }
   }
 ]

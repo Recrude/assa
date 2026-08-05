@@ -210,3 +210,7 @@ main { padding: var(--pad); flex: 1 1 auto; }
   border-left: 1px solid #111;
   padding: 0 4px;
 }
+
+/* 사진 파일이 없는 작품 — 기록된 외곽선만 남긴다. 자리를 지우면 치수 기록이 있다는
+   사실까지 사라지므로 크기는 그대로 두고 테두리로만 표시한다. */
+.no-image { outline: 1px solid #111; outline-offset: -1px; background: #fff; }

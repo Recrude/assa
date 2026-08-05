@@ -44,6 +44,11 @@ let state = { dataset: 'ahn', axis: 'id', dir: 'asc', grid: 'rope', filter: { ty
 
 const clampAR = ar => Math.min(3, Math.max(1/3, ar || 1));
 
+// 기록은 있고 사진 파일만 없는 작품은 깨진 이미지 아이콘 대신 기록된 외곽선만 남긴다.
+// 자리를 지우면 치수 기록이 있다는 사실까지 사라지므로 크기는 그대로 둔다.
+const MISSING_IMAGE =
+  "this.removeAttribute('src');(this.closest('.work')||this).classList.add('no-image')";
+
 // L3 — Scroll-mapped progress 모델 (D052·D055).
 //   progress 0~1 단일 변수로 줌·이동 동시 보간 + rAF 기반 부드러운 따라옴(target → current).
 //   wheel은 target만 갱신, 매 frame current가 target으로 부드럽게 lerp → trackpad jitter·step 사라짐
@@ -80,8 +85,9 @@ async function load(datasetKey) {
     const dom = (v.dominantColors || [])[0]?.rgb;
     let widthCm  = w.size?.widthCm  || 0;
     let heightCm = w.size?.heightCm || 0;
-    if (!widthCm || !heightCm) {
-      // 메타 부재 시 임의 부여 (데이터셋별로 다른 시드)
+    // 안상수 데이터셋은 치수가 기록 자체이므로 지어내지 않는다. 없으면 0으로 두어
+    // 실제 크기 배치에서 빠진다. 대조용 마스터 데이터셋만 임의 비례를 받는다.
+    if (datasetKey !== 'ahn' && (!widthCm || !heightCm)) {
       const fallback = defaultPhysicalSize(i + datasetKey.charCodeAt(0) * 31);
       if (!widthCm)  widthCm  = fallback.widthCm;
       if (!heightCm) heightCm = fallback.heightCm;
@@ -133,7 +139,7 @@ function renderGallery() {
 }
 
 const tileImg = (w, styleAttr) =>
-  `<img class="tile" src="../../${w.image.local}" alt="${escapeHtml(w.title || '')}" data-id="${w.id}" loading="lazy"${styleAttr ? ' style="' + styleAttr + '"' : ''}>`;
+  `<img class="tile" src="../../${w.image.local}" alt="${escapeHtml(w.title || '')}" data-id="${w.id}" loading="lazy" onerror="${MISSING_IMAGE}"${styleAttr ? ' style="' + styleAttr + '"' : ''}>`;
 
 // 빨래줄: 너비 통일·높이 가변·top 정렬
 function renderRope(arr) {
@@ -227,7 +233,7 @@ function renderPhysical() {
   const works = arr.map(w => {
     const wPx = `calc(${w._width} * var(--pxpercm) * 1px)`;
     const hPx = `calc(${w._height} * var(--pxpercm) * 1px)`;
-    return `<div class="work" data-id="${w.id}" style="width:${wPx}; height:${hPx}"><img src="../../${w.image.local}" alt="" loading="lazy"></div>`;
+    return `<div class="work" data-id="${w.id}" style="width:${wPx}; height:${hPx}"><img src="../../${w.image.local}" alt="" loading="lazy" onerror="${MISSING_IMAGE}"></div>`;
   }).join('');
   const totalCm = arr.reduce((s, w) => s + w._width, 0) + Math.max(0, arr.length - 1) * 6 + 100;
   const tickCount = Math.ceil(totalCm / 50);
