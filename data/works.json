@@ -4033,20 +4033,20 @@
     "video": null,
     "collection": "날개집 (비공개)",
     "image": {
-      "original": null,
-      "thumb": null,
+      "original": "https://vvi.kr/assa/media/pages/works/00147/ba803a5571-1785910058/ahn-2025-prt-012.jpg",
+      "thumb": "/artworks/00147.jpg",
       "local": "data/images/AHN-00147.jpg",
-      "status": "missing"
+      "status": "display"
     }
   },
   {
     "id": "AHN-00148",
-    "year": null,
-    "month": null,
-    "type": null,
-    "series": null,
+    "year": 2025,
+    "month": 3,
+    "type": "PRT",
+    "series": "NNN",
     "title": "흙.속에는.봄의.식자가.있다.",
-    "yearMonth": null,
+    "yearMonth": "2025.03",
     "size": null,
     "material": null,
     "installNote": null,
@@ -4054,12 +4054,12 @@
     "otherShows": null,
     "memo": null,
     "video": null,
-    "collection": null,
+    "collection": "날개집 (비공개)",
     "image": {
-      "original": null,
-      "thumb": null,
+      "original": "https://vvi.kr/assa/media/pages/works/00148/5459603bb2-1785910027/ahn-2025-prt-013.jpg",
+      "thumb": "/artworks/00148.jpg",
       "local": "data/images/AHN-00148.jpg",
-      "status": "missing"
+      "status": "display"
     }
   }
 ]
